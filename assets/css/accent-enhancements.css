@@ -698,7 +698,13 @@ body {
 
 .sidebar.sticky {
   position: sticky;
-  top: 2em;
+  top: 5.5rem;
+  max-height: calc(100vh - 6.25rem);
+  overflow-y: auto;
+  scrollbar-width: none;
+}
+.sidebar.sticky::-webkit-scrollbar {
+  display: none;
 }
 
 .author__avatar img {
