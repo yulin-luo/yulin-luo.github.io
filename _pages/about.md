@@ -216,7 +216,7 @@ My name is <strong class="intro-name">Yulin Luo</strong> (罗峪霖). I am a Ph.
   <div class="trajectory-heading">
     <div>
       <h2 id="research-trajectory-title">Research Trajectory</h2>
-      <p>Selected works since 2024. Hollow dots mark arXiv v1 release; solid dots mark acceptance.</p>
+      <p>Selected works since 2024 &middot; hollow = arXiv v1, solid = accepted.</p>
     </div>
     <div class="trajectory-legend" aria-label="Timeline legend">
       <span><i class="dot dot-arxiv"></i> arXiv v1</span>

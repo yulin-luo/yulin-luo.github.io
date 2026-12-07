@@ -3760,3 +3760,102 @@ textarea,
 .intro-link::after {
   display: none !important;
 }
+
+/* ==========================================================================
+   Final Review Polish: Mobile Width Safety & Sidebar Palette (v2026-12-07d)
+   ========================================================================== */
+html, body {
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+/* Calm PKU navy sidebar icons & CV highlight pill (remove residual pink) */
+.profile-contact-item i,
+.sidebar .profile-contact-item i {
+  color: #2E6EA6 !important;
+}
+
+.profile-contact-item.profile-contact-cv {
+  background: #f0f5fa !important;
+  border-color: rgba(1, 47, 99, 0.22) !important;
+  color: #012F63 !important;
+}
+
+.profile-contact-item.profile-contact-cv i {
+  color: #012F63 !important;
+}
+
+.profile-contact-item.profile-contact-cv:hover {
+  background: #e4eef8 !important;
+  border-color: #012F63 !important;
+}
+
+.pub-group-details > summary i {
+  color: #2E6EA6 !important;
+}
+
+.pub-group-details > summary::after {
+  color: #64748b !important;
+}
+
+/* Keep Card 01's 2 pillar links on one compact horizontal row at desktop widths */
+.pillar-links {
+  gap: 0.26rem !important;
+}
+
+.pillar-links a {
+  padding: 0.13rem 0.36rem !important;
+  font-size: 0.65rem !important;
+  gap: 0.2rem !important;
+}
+
+/* Mobile <= 768px: zero horizontal overflow, clean padding */
+@media (max-width: 768px) {
+  #main,
+  .masthead__inner-wrap,
+  .sidebar,
+  .profile_box,
+  .profile-intro,
+  .profile-contact-grid,
+  .page,
+  .page__inner-wrap,
+  .page__content {
+    max-width: 100% !important;
+    min-width: 0 !important;
+    box-sizing: border-box !important;
+  }
+
+  .sidebar {
+    width: 100% !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+
+  .profile-intro {
+    width: 100% !important;
+    word-break: break-word;
+  }
+
+  .profile-contact-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    width: 100% !important;
+  }
+
+  .research-trajectory {
+    overflow-x: auto !important;
+  }
+
+  .trajectory-lane {
+    min-width: 480px;
+  }
+
+  .trajectory-axis {
+    min-width: 480px;
+  }
+
+  .page__content > p:first-of-type {
+    overflow-wrap: break-word;
+  }
+}

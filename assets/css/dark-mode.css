@@ -649,3 +649,15 @@ html[data-theme="dark"] .intro-link {
 html[data-theme="dark"] .intro-link:hover {
   border-bottom-color: rgba(147, 197, 253, 0.55) !important;
 }
+
+/* --- 最终走查深色适配 (v2026-12-07d) --- */
+html[data-theme="dark"] .profile-contact-item i,
+html[data-theme="dark"] .sidebar .profile-contact-item i,
+html[data-theme="dark"] .pub-group-details > summary i {
+  color: #7dd3fc !important;
+}
+html[data-theme="dark"] .profile-contact-item.profile-contact-cv {
+  background: rgba(56, 189, 248, 0.12) !important;
+  border-color: rgba(56, 189, 248, 0.3) !important;
+  color: #e0f2fe !important;
+}
