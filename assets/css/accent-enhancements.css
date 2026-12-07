@@ -1076,6 +1076,7 @@ a.profile-contact-item:hover {
 
 .lane-label i {
   width: 1.05rem;
+  flex-shrink: 0;
   color: #FE667B;
   text-align: center;
 }
@@ -1620,20 +1621,15 @@ a.profile-contact-item:hover {
 
 .paper-box-text .links {
   display: flex;
-  gap: 0.36rem;
+  gap: 0.45rem;
   flex-wrap: wrap;
   margin-top: 0.65rem;
 }
 
 .paper-box-text .links .btn-accent {
   white-space: nowrap;
-  padding: 10px 16px;
-}
-
-@media (min-width: 769px) {
-  .paper-box-text .links {
-    flex-wrap: nowrap;
-  }
+  flex-shrink: 0;
+  padding: 0.36rem 0.72rem;
 }
 
 /* 响应式设计 - 移动端改为上下布局 */
