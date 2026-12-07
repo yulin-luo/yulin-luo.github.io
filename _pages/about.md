@@ -7,14 +7,13 @@ redirect_from:
   - /about/
   - /about.html
 header:
-  og_image: images/lyl_photo.png     # 站外分享（Google/微信）用图
-  teaser: images/lyl_photo.png        # 站内缩略图
+  og_image: images/og-card.png       # 站外分享（Google/微信/Twitter）用图
+  teaser: images/og-card.png          # 站内缩略图
 ---
 
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 
 <span class='anchor' id='about-me'></span>
-My name is <span class="author-highlight">Yulin Luo</span> (罗峪霖). I'm a Ph.D. candidate (since 2023) at the <a href="https://cs.pku.edu.cn/" class="link-accent">School of Computer Science</a>, **Peking University**, advised by Prof. <a href="https://scholar.google.cz/citations?user=voqw10cAAAAJ&hl=zh-CN" class="link-accent">Shanghang Zhang</a>. I received my Bachelor's degree in Automation from **Shanghai Jiao Tong University** in 2023. My current vision is <span class="accent-text">open-world generalization for embodied intelligence</span>. More details are available in my <a href="/files/Yulin_Luo_CV.pdf" class="link-accent"><i class="fas fa-file-pdf"></i> curriculum vitae</a>.
+My name is <span class="author-highlight">Yulin Luo</span> (罗峪霖). I'm a Ph.D. candidate (since 2023) at the <a href="https://cs.pku.edu.cn/" class="link-accent">School of Computer Science</a>, **Peking University**, advised by Prof. <a href="https://www.shanghangzhang.com/" class="link-accent">Shanghang Zhang</a>. I received my Bachelor's degree in Automation from **Shanghai Jiao Tong University** in 2023. My current vision is <span class="accent-text">open-world generalization for embodied intelligence</span>. More details are available in my <a href="/files/Yulin_Luo_CV.pdf" class="link-accent"><i class="fas fa-file-pdf"></i> curriculum vitae</a>.
 
 <details class="quick-jump-nav">
   <summary aria-label="Open section navigation">
@@ -101,7 +100,7 @@ My name is <span class="author-highlight">Yulin Luo</span> (罗峪霖). I'm a Ph
       <h3>Peking University</h3>
       <div class="credential-line"><i class="fas fa-graduation-cap"></i><span>Ph.D. Candidate</span></div>
       <div class="credential-line"><i class="fas fa-building-columns"></i><span>School of Computer Science</span></div>
-      <div class="credential-line"><i class="fas fa-user-tie"></i><span>Advisor: Prof. <a href="https://scholar.google.cz/citations?user=voqw10cAAAAJ&hl=zh-CN" class="link-accent">Shanghang Zhang</a></span></div>
+      <div class="credential-line"><i class="fas fa-user-tie"></i><span>Advisor: Prof. <a href="https://www.shanghangzhang.com/" class="link-accent">Shanghang Zhang</a></span></div>
     </div>
   </div>
   <div class="credential-card floating-card">
@@ -164,7 +163,7 @@ My name is <span class="author-highlight">Yulin Luo</span> (罗峪霖). I'm a Ph
   <div class="trajectory-heading">
     <div>
       <h2 id="research-trajectory-title">Research Trajectory</h2>
-      <p>Selected first / co-first works since 2024. Hollow dots mark arXiv v1 release; solid dots mark acceptance.</p>
+      <p>Selected works since 2024. Hollow dots mark arXiv v1 release; solid dots mark acceptance.</p>
     </div>
     <div class="trajectory-legend" aria-label="Timeline legend">
       <span><i class="dot dot-arxiv"></i> arXiv v1</span>
@@ -275,6 +274,37 @@ My name is <span class="author-highlight">Yulin Luo</span> (罗峪霖). I'm a Ph
   </div>
 
   <div class="pub-group" id="pub-group-first">
+  <div id="pub-deepvision-vla" class='paper-box floating-card' data-order="20260315618" data-tags="First Author, Conference, CCF-A, Embodied AI, VLA">
+    <div class='paper-box-image paper-box-image-duo'>
+      <div class="badge pulse-accent">ACM MM 2026</div>
+      <a class="paper-image-link" href="images/deepvision-vla-teaser.webp" aria-label="Open full-size DeepVision-VLA teaser">
+        <img src='images/deepvision-vla-teaser.webp' alt="DeepVision-VLA teaser" width="1281" height="521" decoding="async" loading="lazy">
+      </a>
+      <div class="paper-image-caption"><span>Teaser</span>Vision foundation representations before robot action</div>
+      <a class="paper-image-link" href="images/deepvision-vla-method.webp" aria-label="Open full-size DeepVision-VLA method diagram">
+        <img src='images/deepvision-vla-method.webp' alt="DeepVision-VLA method diagram" width="1800" height="926" decoding="async" loading="lazy">
+      </a>
+      <div class="paper-image-caption"><span>Method</span>Representation enhancement pipeline for VLA policies</div>
+    </div>
+    <div class='paper-box-text'>
+      <h3>Look Before Acting: Enhancing Vision Foundation Representations for Vision-Language-Action Models</h3>
+      <div class="paper-short-name">Short name: DeepVision-VLA</div>
+      <div class="authors"><span class="author-highlight">Yulin Luo</span>⭐️, Hao Chen⭐️†, Zhuangzhe Wu⭐️, Bowen Sui⭐️, Jiaming Liu⭐️†, et al., Shanghang Zhang📧</div>
+      <div class="venue"><span>ACM International Conference on Multimedia (ACM MM), 2026</span></div>
+      <div class="paper-timeline"><i class="fas fa-clock"></i><span>arXiv v1: 2026.03 · Accepted: 2026.07</span></div>
+      <div class="paper-tldr"><span>Claim:</span> A systematic look inside the VLA backbone reveals that visual-token sensitivity decays with depth: injecting multi-level visual features into deeper layers (VL-MoT + action-guided visual pruning) yields <b>+9.0% / +7.5%</b> over prior SOTA on simulated and real-world tasks — <i>look before acting</i>.</div>
+      <div class="links">
+        <a href="https://arxiv.org/abs/2603.15618" class="btn-accent"><i class="fas fa-file-alt"></i> Paper</a>
+        <a href="https://dl.acm.org/doi/10.1145/3767308.3835774" class="btn-accent"><i class="fas fa-award"></i> ACM MM</a>
+        <a href="https://deepvision-vla.github.io/" class="btn-accent"><i class="fas fa-globe"></i> Project</a>
+        <a href="https://github.com/yulin-luo/deepvision-vla" class="btn-accent"><i class="fab fa-github"></i> Code</a>
+        <a href="https://huggingface.co/lyl010221-pku/deepvision-vla-qwenvla-oft-h16" class="btn-accent"><i class="fas fa-cube"></i> Models</a>
+        <a href="https://deepvision-vla.github.io/static/pdfs/deepvision-vla-acmmm2026-poster.pdf" class="btn-accent"><i class="fas fa-file-pdf"></i> Poster</a>
+        <a href="https://mp.weixin.qq.com/s/q9brBo3pf750Lq6UXchK3g" class="btn-accent media-link" target="_blank" rel="noopener"><i class="fas fa-newspaper"></i> 量子位</a>
+      </div>
+    </div>
+  </div>
+
   <div id="pub-robobench" class='paper-box floating-card' data-order="20251017801" data-tags="First Author, Conference, CCF-B, Embodied AI, Benchmark">
     <div class='paper-box-image paper-box-image-duo'>
       <div class="badge pulse-accent">ECCV 2026</div>
@@ -298,36 +328,9 @@ My name is <span class="author-highlight">Yulin Luo</span> (罗峪霖). I'm a Ph
         <a href="https://robo-bench.github.io/" class="btn-accent"><i class="fas fa-globe"></i> Project</a>
         <a href="https://github.com/yulin-luo/RoboBench" class="btn-accent"><i class="fab fa-github"></i> Code</a>
         <a href="https://huggingface.co/datasets/LeoFan01/RoboBench" class="btn-accent"><i class="fas fa-database"></i> Dataset</a>
+        <a href="https://huggingface.co/datasets/lyl010221-pku/RoboBench-Results" class="btn-accent"><i class="fas fa-chart-bar"></i> Results</a>
         <a href="https://eccv.ecva.net/virtual/2026/poster/4213" class="btn-accent" target="_blank" rel="noopener"><i class="fas fa-chalkboard"></i> ECCV</a>
         <a href="https://mp.weixin.qq.com/s/SdGEqu_1mz14DhUumTZ3FQ" class="btn-accent media-link" target="_blank" rel="noopener"><i class="fas fa-newspaper"></i> 具身智能之心</a>
-      </div>
-    </div>
-  </div>
-
-  <div id="pub-ssd-llm" class='paper-box floating-card' data-order="20240502363" data-tags="First Author, Conference, CCF-B, Data-centric AI, Data Augmentation">
-    <div class='paper-box-image paper-box-image-duo'>
-      <div class="badge pulse-accent">ECCV 2024</div>
-      <a class="paper-image-link" href="images/ssdllm.webp" aria-label="Open full-size SSD-LLM teaser">
-        <img src='images/ssdllm.webp' alt="SSD-LLM teaser" width="1800" height="1039" decoding="async" loading="lazy">
-      </a>
-      <div class="paper-image-caption"><span>Teaser</span>Workflow for discovering subpopulation structure</div>
-      <a class="paper-image-link" href="images/ssdllm-method.webp" aria-label="Open full-size SSD-LLM method diagram">
-        <img src='images/ssdllm-method.webp' alt="SSD-LLM method diagram" width="1800" height="688" decoding="async" loading="lazy">
-      </a>
-      <div class="paper-image-caption"><span>Method</span>Caption, criteria generation, refinement, and assignment</div>
-    </div>
-    <div class='paper-box-text'>
-      <h3>LLM as Dataset Analyst: Subpopulation Structure Discovery with Large Language Model</h3>
-      <div class="paper-short-name">Short name: SSD-LLM</div>
-      <div class="authors"><span class="author-highlight">Yulin Luo</span>⭐️, Ruichuan An⭐️, Bocheng Zou, Yiming Tang, Jiaming Liu, Shanghang Zhang📧</div>
-      <div class="venue"><span>European Conference on Computer Vision (ECCV), 2024</span></div>
-      <div class="paper-timeline"><i class="fas fa-clock"></i><span>arXiv v1: 2024.05 · Accepted: 2024.07</span></div>
-      <div class="paper-tldr"><span>Claim:</span> <b>The first systematic exploration</b> of dataset subpopulation structure: SSD-LLM casts the LLM as a dataset analyst that discovers hidden subpopulations by itself — exposing dataset bias and prescribing which data to add next, a concrete mechanism for model–data co-evolution.</div>
-      <div class="links">
-        <a href="https://arxiv.org/abs/2405.02363" class="btn-accent"><i class="fas fa-file-alt"></i> Paper</a>
-        <a href="https://doi.org/10.1007/978-3-031-73414-4_14" class="btn-accent"><i class="fas fa-award"></i> ECCV</a>
-        <a href="https://llm-as-dataset-analyst.github.io/" class="btn-accent"><i class="fas fa-globe"></i> Project</a>
-        <a href="https://github.com/yulin-luo/SSDLLM" class="btn-accent"><i class="fab fa-github"></i> Code</a>
       </div>
     </div>
   </div>
@@ -359,65 +362,67 @@ My name is <span class="author-highlight">Yulin Luo</span> (罗峪霖). I'm a Ph
     </div>
   </div>
 
-  <div id="pub-deepvision-vla" class='paper-box floating-card' data-order="20260315618" data-tags="First Author, Conference, CCF-A, Embodied AI, VLA">
+  <div id="pub-ssd-llm" class='paper-box floating-card' data-order="20240502363" data-tags="First Author, Conference, CCF-B, Data-centric AI, Data Augmentation">
     <div class='paper-box-image paper-box-image-duo'>
-      <div class="badge pulse-accent">ACM MM 2026</div>
-      <a class="paper-image-link" href="images/deepvision-vla-teaser.webp" aria-label="Open full-size DeepVision-VLA teaser">
-        <img src='images/deepvision-vla-teaser.webp' alt="DeepVision-VLA teaser" width="1281" height="521" decoding="async" loading="lazy">
+      <div class="badge pulse-accent">ECCV 2024</div>
+      <a class="paper-image-link" href="images/ssdllm.webp" aria-label="Open full-size SSD-LLM teaser">
+        <img src='images/ssdllm.webp' alt="SSD-LLM teaser" width="1800" height="1039" decoding="async" loading="lazy">
       </a>
-      <div class="paper-image-caption"><span>Teaser</span>Vision foundation representations before robot action</div>
-      <a class="paper-image-link" href="images/deepvision-vla-method.webp" aria-label="Open full-size DeepVision-VLA method diagram">
-        <img src='images/deepvision-vla-method.webp' alt="DeepVision-VLA method diagram" width="1800" height="926" decoding="async" loading="lazy">
+      <div class="paper-image-caption"><span>Teaser</span>Workflow for discovering subpopulation structure</div>
+      <a class="paper-image-link" href="images/ssdllm-method.webp" aria-label="Open full-size SSD-LLM method diagram">
+        <img src='images/ssdllm-method.webp' alt="SSD-LLM method diagram" width="1800" height="688" decoding="async" loading="lazy">
       </a>
-      <div class="paper-image-caption"><span>Method</span>Representation enhancement pipeline for VLA policies</div>
+      <div class="paper-image-caption"><span>Method</span>Caption, criteria generation, refinement, and assignment</div>
     </div>
     <div class='paper-box-text'>
-      <h3>Look Before Acting: Enhancing Vision Foundation Representations for Vision-Language-Action Models</h3>
-      <div class="paper-short-name">Short name: DeepVision-VLA</div>
-      <div class="authors"><span class="author-highlight">Yulin Luo</span>⭐️, Hao Chen⭐️†, Zhuangzhe Wu⭐️, Bowen Sui⭐️, Jiaming Liu⭐️†, et al., Shanghang Zhang📧</div>
-      <div class="venue"><span>ACM International Conference on Multimedia (ACM MM), 2026</span></div>
-      <div class="paper-timeline"><i class="fas fa-clock"></i><span>arXiv v1: 2026.03 · Accepted: 2026.07</span></div>
-      <div class="paper-tldr"><span>Claim:</span> A systematic look inside the VLA backbone reveals that visual-token sensitivity decays with depth: injecting multi-level visual features into deeper layers (VL-MoT + action-guided visual pruning) yields <b>+9.0% / +7.5%</b> over prior SOTA on simulated and real-world tasks — <i>look before acting</i>.</div>
+      <h3>LLM as Dataset Analyst: Subpopulation Structure Discovery with Large Language Model</h3>
+      <div class="paper-short-name">Short name: SSD-LLM</div>
+      <div class="authors"><span class="author-highlight">Yulin Luo</span>⭐️, Ruichuan An⭐️, Bocheng Zou, Yiming Tang, Jiaming Liu, Shanghang Zhang📧</div>
+      <div class="venue"><span>European Conference on Computer Vision (ECCV), 2024</span></div>
+      <div class="paper-timeline"><i class="fas fa-clock"></i><span>arXiv v1: 2024.05 · Accepted: 2024.07</span></div>
+      <div class="paper-tldr"><span>Claim:</span> <b>The first systematic exploration</b> of dataset subpopulation structure: SSD-LLM casts the LLM as a dataset analyst that discovers hidden subpopulations by itself — exposing dataset bias and prescribing which data to add next, a concrete mechanism for model–data co-evolution.</div>
       <div class="links">
-        <a href="https://arxiv.org/abs/2603.15618" class="btn-accent"><i class="fas fa-file-alt"></i> Paper</a>
-        <a href="https://dl.acm.org/doi/10.1145/3767308.3835774" class="btn-accent"><i class="fas fa-award"></i> ACM MM</a>
-        <a href="https://deepvision-vla.github.io/" class="btn-accent"><i class="fas fa-globe"></i> Project</a>
-        <a href="https://github.com/yulin-luo/deepvision-vla" class="btn-accent"><i class="fab fa-github"></i> Code</a>
-        <a href="https://deepvision-vla.github.io/static/pdfs/deepvision-vla-acmmm2026-poster.pdf" class="btn-accent"><i class="fas fa-file-pdf"></i> Poster</a>
-        <a href="https://mp.weixin.qq.com/s/q9brBo3pf750Lq6UXchK3g" class="btn-accent media-link" target="_blank" rel="noopener"><i class="fas fa-newspaper"></i> 量子位</a>
+        <a href="https://arxiv.org/abs/2405.02363" class="btn-accent"><i class="fas fa-file-alt"></i> Paper</a>
+        <a href="https://doi.org/10.1007/978-3-031-73414-4_14" class="btn-accent"><i class="fas fa-award"></i> ECCV</a>
+        <a href="https://llm-as-dataset-analyst.github.io/" class="btn-accent"><i class="fas fa-globe"></i> Project</a>
+        <a href="https://github.com/yulin-luo/SSDLLM" class="btn-accent"><i class="fab fa-github"></i> Code</a>
+        <a href="https://www.youtube.com/watch?v=pw-ZPzlXtQA" class="btn-accent" target="_blank" rel="noopener"><i class="fab fa-youtube"></i> Video</a>
       </div>
     </div>
   </div>
+
   </div>
 
   <details class="pub-group-details" id="pub-group-coauthor">
     <summary><i class="fas fa-layer-group"></i><span>Co-authored Papers</span><span class="pub-group-count">5</span></summary>
     <div class="pub-group-body">
-  <div id="pub-randstainna" class='paper-box floating-card' data-order="20220612694" data-tags="Co-First Author, Conference, CCF-B, Medical Imaging, Data Augmentation">
+  <div id="pub-seear1" class='paper-box floating-card' data-order="20250621669" data-tags="Other, Conference, CCF-A, Embodied AI, Agentic, World Model">
     <div class='paper-box-image paper-box-image-duo'>
-      <div class="badge pulse-accent">MICCAI 2022</div>
-      <a class="paper-image-link" href="images/randstainna.webp" aria-label="Open full-size RandStainNA teaser">
-        <img src='images/randstainna.webp' alt="RandStainNA teaser" width="1800" height="1147" decoding="async" loading="lazy">
+      <div class="badge pulse-accent">NeurIPS 2025</div>
+      <a class="paper-image-link" href="images/seear1-teaser.webp" aria-label="Open full-size SEEA-R1 teaser">
+        <img src='images/seear1-teaser.webp' alt="SEEA-R1 teaser" width="789" height="390" decoding="async" loading="lazy">
       </a>
-      <div class="paper-image-caption"><span>Teaser</span>Stain augmentation and normalization are bridged</div>
-      <a class="paper-image-link" href="images/randstainna-method.webp" aria-label="Open full-size RandStainNA method diagram">
-        <img src='images/randstainna-method.webp' alt="RandStainNA method diagram" width="1800" height="1066" decoding="async" loading="lazy">
+      <div class="paper-image-caption"><span>Teaser</span>Self-evolving embodied agents through tree search</div>
+      <a class="paper-image-link" href="images/seear1-method.webp" aria-label="Open full-size SEEA-R1 method diagram">
+        <img src='images/seear1-method.webp' alt="SEEA-R1 data and model evolution framework" width="1800" height="1010" decoding="async" loading="lazy">
       </a>
-      <div class="paper-image-caption"><span>Method</span>Random virtual templates for stain-agnostic training</div>
+      <div class="paper-image-caption"><span>Method</span>Coupled data and model evolution with relative advantages</div>
     </div>
     <div class='paper-box-text'>
-      <h3>RandStainNA: Learning Stain-Agnostic Features from Histology Slides by Bridging Stain Augmentation and Normalization</h3>
-      <div class="authors">Yiqing Shen⭐️, <span class="author-highlight">Yulin Luo</span>⭐️, Dinggang Shen, Jing Ke📧</div>
-      <div class="venue"><span>Medical Image Computing and Computer Assisted Intervention (MICCAI), 2022</span></div>
-      <div class="paper-timeline"><i class="fas fa-clock"></i><span>arXiv v1: 2022.06 · Accepted: 2022.06</span></div>
-      <div class="paper-tldr"><span>Claim:</span> Histology models break when the stain changes. RandStainNA unifies stain normalization and augmentation into one scheme — random color-space sampling within a practicable range — consistently improving generalization across diagnostic tasks and backbones.</div>
+      <h3>SEEA-R1: Tree-Structured Reinforcement Fine-Tuning for Self-Evolving Embodied Agents</h3>
+      <div class="authors">Wanxin Tian⭐️, Shijie Zhang⭐️, Kevin Zhang⭐️, Xiaowei Chi, Chun-Kai Fan, Junyu Lu, <span class="author-highlight">Yulin Luo</span>, et al., Shanghang Zhang📧, Jian Tang📧</div>
+      <div class="venue"><span>Advances in Neural Information Processing Systems (NeurIPS), 2025</span></div>
+      <div class="paper-timeline"><i class="fas fa-clock"></i><span>arXiv v1: 2025.06 · Accepted: 2025.09</span></div>
+      <div class="paper-tldr"><span>Claim:</span> <b>The first RFT framework for self-evolving embodied agents</b>: Tree-GRPO turns sparse delayed rewards into dense intermediate signals, and a multi-modal generative reward model frees self-evolution from hand-crafted rewards — surpassing GPT-4o on ALFWorld even without ground-truth rewards.</div>
       <div class="links">
-        <a href="https://arxiv.org/abs/2206.12694" class="btn-accent"><i class="fas fa-file-alt"></i> Paper</a>
-        <a href="https://doi.org/10.1007/978-3-031-16434-7_21" class="btn-accent"><i class="fas fa-award"></i> MICCAI</a>
-        <a href="https://github.com/yiqings/RandStainNA" class="btn-accent"><i class="fab fa-github"></i> Code</a>
+        <a href="https://arxiv.org/abs/2506.21669" class="btn-accent"><i class="fas fa-file-alt"></i> Paper</a>
+        <a href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/7103cd82de95a7b30983fcf74ba499ac-Abstract-Conference.html" class="btn-accent"><i class="fas fa-award"></i> NeurIPS</a>
+        <a href="https://seea-r1.github.io/" class="btn-accent"><i class="fas fa-globe"></i> Project</a>
+        <a href="https://github.com/AurumTian/seea-r1" class="btn-accent"><i class="fab fa-github"></i> Code</a>
       </div>
     </div>
   </div>
+
   <div id="pub-robomind" class='paper-box floating-card' data-order="20241213877" data-tags="Other, Conference, CCF-B, Embodied AI, Benchmark">
     <div class='paper-box-image paper-box-image-duo'>
       <div class="badge pulse-accent">RSS 2025</div>
@@ -438,13 +443,14 @@ My name is <span class="author-highlight">Yulin Luo</span> (罗峪霖). I'm a Ph
       <div class="paper-tldr"><span>Claim:</span> Skills should transfer across robot bodies, not be re-learned per platform. RoboMIND is <b>the largest multi-embodiment teleoperation dataset on a unified platform</b> (107k trajectories, 479 tasks, 4 embodiments) — a data foundation to test and push general manipulation.</div>
       <div class="links">
         <a href="https://arxiv.org/abs/2412.13877" class="btn-accent"><i class="fas fa-file-alt"></i> Paper</a>
-        <a href="https://roboticsconference.org/program/papers/152/" class="btn-accent"><i class="fas fa-award"></i> RSS</a>
+        <a href="https://roboticsconference.org/2025/program/papers/152/" class="btn-accent"><i class="fas fa-award"></i> RSS</a>
         <a href="https://x-humanoid-robomind.github.io/" class="btn-accent"><i class="fas fa-globe"></i> Project</a>
         <a href="https://github.com/x-humanoid-robomind" class="btn-accent"><i class="fab fa-github"></i> Code</a>
         <a href="https://huggingface.co/datasets/x-humanoid-robomind/RoboMIND" class="btn-accent"><i class="fas fa-database"></i> Dataset</a>
       </div>
     </div>
   </div>
+
   <div id="pub-draw-and-understand" class='paper-box floating-card' data-order="20240320271" data-tags="Other, Conference, CCF-A, Computer Vision, MLLM">
     <div class='paper-box-image paper-box-image-duo'>
       <div class="badge pulse-accent">ICLR 2025</div>
@@ -473,32 +479,7 @@ My name is <span class="author-highlight">Yulin Luo</span> (罗峪霖). I'm a Ph
       </div>
     </div>
   </div>
-  <div id="pub-seear1" class='paper-box floating-card' data-order="20250621669" data-tags="Other, Conference, CCF-A, Embodied AI, Agentic, World Model">
-    <div class='paper-box-image paper-box-image-duo'>
-      <div class="badge pulse-accent">NeurIPS 2025</div>
-      <a class="paper-image-link" href="images/seear1-teaser.webp" aria-label="Open full-size SEEA-R1 teaser">
-        <img src='images/seear1-teaser.webp' alt="SEEA-R1 teaser" width="789" height="390" decoding="async" loading="lazy">
-      </a>
-      <div class="paper-image-caption"><span>Teaser</span>Self-evolving embodied agents through tree search</div>
-      <a class="paper-image-link" href="images/seear1-method.webp" aria-label="Open full-size SEEA-R1 method diagram">
-        <img src='images/seear1-method.webp' alt="SEEA-R1 data and model evolution framework" width="1800" height="1010" decoding="async" loading="lazy">
-      </a>
-      <div class="paper-image-caption"><span>Method</span>Coupled data and model evolution with relative advantages</div>
-    </div>
-    <div class='paper-box-text'>
-      <h3>SEEA-R1: Tree-Structured Reinforcement Fine-Tuning for Self-Evolving Embodied Agents</h3>
-      <div class="authors">Wanxin Tian⭐️, Shijie Zhang⭐️, Kevin Zhang⭐️, Xiaowei Chi, Chun-Kai Fan, Junyu Lu, <span class="author-highlight">Yulin Luo</span>, et al., Shanghang Zhang📧, Jian Tang📧</div>
-      <div class="venue"><span>Advances in Neural Information Processing Systems (NeurIPS), 2025</span></div>
-      <div class="paper-timeline"><i class="fas fa-clock"></i><span>arXiv v1: 2025.06 · Accepted: 2025.09</span></div>
-      <div class="paper-tldr"><span>Claim:</span> <b>The first RFT framework for self-evolving embodied agents</b>: Tree-GRPO turns sparse delayed rewards into dense intermediate signals, and a multi-modal generative reward model frees self-evolution from hand-crafted rewards — surpassing GPT-4o on ALFWorld even without ground-truth rewards.</div>
-      <div class="links">
-        <a href="https://arxiv.org/abs/2506.21669" class="btn-accent"><i class="fas fa-file-alt"></i> Paper</a>
-        <a href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/7103cd82de95a7b30983fcf74ba499ac-Abstract-Conference.html" class="btn-accent"><i class="fas fa-award"></i> NeurIPS</a>
-        <a href="https://seea-r1.github.io/" class="btn-accent"><i class="fas fa-globe"></i> Project</a>
-        <a href="https://github.com/AurumTian/seea-r1" class="btn-accent"><i class="fab fa-github"></i> Code</a>
-      </div>
-    </div>
-  </div>
+
   <div id="pub-mofme" class='paper-box floating-card' data-order="20231216610" data-tags="Other, Conference, CCF-A, Computer Vision, MoE">
     <div class='paper-box-image paper-box-image-duo'>
       <div class="badge pulse-accent">AAAI 2024</div>
@@ -525,14 +506,35 @@ My name is <span class="author-highlight">Yulin Luo</span> (罗峪霖). I'm a Ph
       </div>
     </div>
   </div>
+
+  <div id="pub-randstainna" class='paper-box floating-card' data-order="20220612694" data-tags="Co-First Author, Conference, CCF-B, Medical Imaging, Data Augmentation">
+    <div class='paper-box-image paper-box-image-duo'>
+      <div class="badge pulse-accent">MICCAI 2022</div>
+      <a class="paper-image-link" href="images/randstainna.webp" aria-label="Open full-size RandStainNA teaser">
+        <img src='images/randstainna.webp' alt="RandStainNA teaser" width="1800" height="1147" decoding="async" loading="lazy">
+      </a>
+      <div class="paper-image-caption"><span>Teaser</span>Stain augmentation and normalization are bridged</div>
+      <a class="paper-image-link" href="images/randstainna-method.webp" aria-label="Open full-size RandStainNA method diagram">
+        <img src='images/randstainna-method.webp' alt="RandStainNA method diagram" width="1800" height="1066" decoding="async" loading="lazy">
+      </a>
+      <div class="paper-image-caption"><span>Method</span>Random virtual templates for stain-agnostic training</div>
+    </div>
+    <div class='paper-box-text'>
+      <h3>RandStainNA: Learning Stain-Agnostic Features from Histology Slides by Bridging Stain Augmentation and Normalization</h3>
+      <div class="authors">Yiqing Shen⭐️, <span class="author-highlight">Yulin Luo</span>⭐️, Dinggang Shen, Jing Ke📧</div>
+      <div class="venue"><span>Medical Image Computing and Computer Assisted Intervention (MICCAI), 2022</span></div>
+      <div class="paper-timeline"><i class="fas fa-clock"></i><span>arXiv v1: 2022.06 · Accepted: 2022.06</span></div>
+      <div class="paper-tldr"><span>Claim:</span> Histology models break when the stain changes. RandStainNA unifies stain normalization and augmentation into one scheme — random color-space sampling within a practicable range — consistently improving generalization across diagnostic tasks and backbones.</div>
+      <div class="links">
+        <a href="https://arxiv.org/abs/2206.12694" class="btn-accent"><i class="fas fa-file-alt"></i> Paper</a>
+        <a href="https://doi.org/10.1007/978-3-031-16434-7_21" class="btn-accent"><i class="fas fa-award"></i> MICCAI</a>
+        <a href="https://github.com/yiqings/RandStainNA" class="btn-accent"><i class="fab fa-github"></i> Code</a>
+      </div>
+    </div>
+  </div>
+
     </div>
   </details>
-
-
-
-
-
-
 </div>
 
 <span class='anchor' id='awards'></span>

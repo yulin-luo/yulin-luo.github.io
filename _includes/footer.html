@@ -32,18 +32,20 @@
   </div>
 </footer>
 
-<div id="img-lightbox" aria-hidden="true"><img alt=""></div>
+<div id="img-lightbox" aria-hidden="true"></div>
 
 <script>
 // 主题切换：初始化由 head/custom.html 的内联脚本完成（避免闪烁），这里只接管按钮
 document.addEventListener('DOMContentLoaded', function() {
   // --- 图片点击放大 lightbox ---
   var lightbox = document.getElementById('img-lightbox');
-  var lightboxImg = lightbox ? lightbox.querySelector('img') : null;
-  if (lightbox && lightboxImg) {
+  if (lightbox) {
     var openLightbox = function(src, alt) {
-      lightboxImg.src = src;
-      lightboxImg.alt = alt || '';
+      lightbox.textContent = '';
+      var img = document.createElement('img');
+      img.src = src;
+      img.alt = alt || 'Expanded preview';
+      lightbox.appendChild(img);
       lightbox.classList.add('open');
       lightbox.setAttribute('aria-hidden', 'false');
       document.body.style.overflow = 'hidden';
@@ -51,7 +53,7 @@ document.addEventListener('DOMContentLoaded', function() {
     var closeLightbox = function() {
       lightbox.classList.remove('open');
       lightbox.setAttribute('aria-hidden', 'true');
-      lightboxImg.src = '';
+      lightbox.textContent = '';
       document.body.style.overflow = '';
     };
     lightbox.addEventListener('click', closeLightbox);
@@ -66,7 +68,8 @@ document.addEventListener('DOMContentLoaded', function() {
     document.querySelectorAll('.paper-image-link').forEach(function(link) {
       link.addEventListener('click', function(e) {
         e.preventDefault();
-        openLightbox(link.href, '');
+        var thumb = link.querySelector('img');
+        openLightbox(link.href, thumb ? thumb.alt : '');
       });
     });
   }
