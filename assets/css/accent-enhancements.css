@@ -3692,3 +3692,71 @@ textarea,
   font-family: var(--font-mono) !important;
   font-variant-numeric: tabular-nums;
 }
+
+/* ==========================================================================
+   Masthead Font Sync & Calm Editorial Bio Intro (v2026-12-07c)
+   ========================================================================== */
+.masthead,
+.greedy-nav,
+.greedy-nav a,
+.greedy-nav .visible-links a {
+  font-family: var(--font-sans) !important;
+}
+
+.greedy-nav .visible-links {
+  align-items: center !important;
+}
+
+.greedy-nav .visible-links a {
+  font-size: 0.87rem !important;
+  font-weight: 500 !important;
+  letter-spacing: -0.006em !important;
+  color: #475569 !important;
+}
+
+.greedy-nav .masthead__menu-item--lg a {
+  font-family: var(--font-serif) !important;
+  font-size: 1.28rem !important;
+  font-weight: 600 !important;
+  letter-spacing: -0.02em !important;
+  color: #0f172a !important;
+  margin-right: 1.1rem !important;
+}
+
+.page__content > p:first-of-type {
+  font-size: 0.97rem !important;
+  line-height: 1.78 !important;
+  color: #334155 !important;
+  font-weight: 400 !important;
+}
+
+.intro-name {
+  color: #0f172a !important;
+  font-weight: 600 !important;
+}
+
+.intro-vision {
+  font-family: var(--font-serif) !important;
+  font-style: italic !important;
+  font-size: 1.05em !important;
+  font-weight: 500 !important;
+  color: #0f172a !important;
+}
+
+.intro-link {
+  color: #012F63 !important;
+  font-weight: 500 !important;
+  text-decoration: none !important;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.16s ease, color 0.16s ease;
+}
+
+.intro-link:hover {
+  color: #012F63 !important;
+  border-bottom-color: rgba(1, 47, 99, 0.45) !important;
+  text-decoration: none !important;
+}
+
+.intro-link::after {
+  display: none !important;
+}

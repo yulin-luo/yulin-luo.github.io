@@ -13,7 +13,7 @@ header:
 
 
 <span class='anchor' id='about-me'></span>
-My name is <strong class="intro-name">Yulin Luo</strong> (罗峪霖). I'm a Ph.D. candidate (since 2023) at the <a href="https://cs.pku.edu.cn/" class="link-accent">School of Computer Science</a>, **Peking University**, advised by Prof. <a href="https://www.shanghangzhang.com/" class="link-accent">Shanghang Zhang</a>. I received my Bachelor's degree in Automation from **Shanghai Jiao Tong University** in 2023. My current vision is <span class="accent-text">open-world generalization for embodied intelligence</span>. More details are available in my <a href="/files/Yulin_Luo_CV.pdf" class="link-accent"><i class="fas fa-file-pdf"></i> curriculum vitae</a>.
+My name is <strong class="intro-name">Yulin Luo</strong> (罗峪霖). I am a Ph.D. candidate at the <a href="https://cs.pku.edu.cn/" class="intro-link">School of Computer Science</a>, Peking University (since 2023), advised by Prof. <a href="https://www.shanghangzhang.com/" class="intro-link">Shanghang Zhang</a>. Previously, I received my B.Eng. in Automation from Shanghai Jiao Tong University in 2023. My research focuses on <em class="intro-vision">open-world generalization for embodied intelligence</em>. More details are available in my <a href="/files/Yulin_Luo_CV.pdf" class="intro-link">curriculum vitae</a>.
 
 <details class="quick-jump-nav">
   <summary aria-label="Open section navigation">
@@ -68,7 +68,7 @@ My name is <strong class="intro-name">Yulin Luo</strong> (罗峪霖). I'm a Ph.D
     </div>
   </div>
   <figure class="generalization-figure agenda-figure">
-    <img src="images/open_world_generalization_teaser_en.webp" alt="Open-world generalization hierarchy for embodied intelligence" width="1648" height="893" decoding="async" fetchpriority="high">
+    <img src="images/open_world_generalization_teaser_en.webp?v=20261207-vec" alt="Open-world generalization ladder for embodied intelligence" width="2400" height="1320" decoding="async" fetchpriority="high">
     <figcaption>Open-world generalization ladder for embodied intelligence &mdash; click to expand.</figcaption>
   </figure>
 </section>

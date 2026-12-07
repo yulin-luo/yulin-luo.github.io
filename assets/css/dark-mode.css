@@ -628,3 +628,24 @@ html[data-theme="dark"] .paper-alias {
   color: #cbd5e1 !important;
   border-color: rgba(255, 255, 255, 0.12) !important;
 }
+
+/* --- 导航字体同步与极简自我介绍深色适配 (v2026-12-07c) --- */
+html[data-theme="dark"] .greedy-nav .masthead__menu-item--lg a {
+  color: #f8fafc !important;
+}
+html[data-theme="dark"] .greedy-nav .visible-links a {
+  color: #94a3b8 !important;
+}
+html[data-theme="dark"] .greedy-nav .visible-links a:hover,
+html[data-theme="dark"] .greedy-nav .visible-links a.active {
+  color: #f8fafc !important;
+}
+html[data-theme="dark"] .intro-vision {
+  color: #f1f5f9 !important;
+}
+html[data-theme="dark"] .intro-link {
+  color: #93c5fd !important;
+}
+html[data-theme="dark"] .intro-link:hover {
+  border-bottom-color: rgba(147, 197, 253, 0.55) !important;
+}
