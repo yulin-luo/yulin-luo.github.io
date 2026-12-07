@@ -3614,3 +3614,81 @@ a.profile-contact-item:hover {
   font-size: 0.71rem;
   font-weight: 600;
 }
+
+/* ==========================================================================
+   Editorial Academic Typography: Newsreader + Inter + JetBrains Mono
+   ========================================================================== */
+:root {
+  --font-serif: "Newsreader", Georgia, "Times New Roman", serif;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+body,
+button,
+input,
+select,
+textarea,
+.page__content,
+.sidebar,
+.masthead,
+.site-footer {
+  font-family: var(--font-sans) !important;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Editorial optical serif for brand, author name, section headings, and paper titles */
+.masthead__menu-item--lg a,
+.sidebar .author__name,
+.footer-name,
+.page__content h1,
+.agenda-header h2,
+#research-trajectory-title,
+.paper-box-text h3 {
+  font-family: var(--font-serif) !important;
+  font-optical-sizing: auto;
+}
+
+.masthead__menu-item--lg a {
+  font-weight: 600 !important;
+  font-size: 1.15rem !important;
+  letter-spacing: -0.015em !important;
+}
+
+.sidebar .author__name {
+  font-weight: 600 !important;
+  font-size: 1.48rem !important;
+  letter-spacing: -0.02em !important;
+}
+
+.page__content h1 {
+  font-weight: 600 !important;
+  font-size: 1.62rem !important;
+  letter-spacing: -0.02em !important;
+}
+
+.agenda-header h2,
+#research-trajectory-title {
+  font-weight: 600 !important;
+  font-size: 1.28rem !important;
+  letter-spacing: -0.015em !important;
+}
+
+.paper-box-text h3 {
+  font-weight: 600 !important;
+  font-size: 1.13rem !important;
+  line-height: 1.36 !important;
+  letter-spacing: -0.012em !important;
+}
+
+/* Crisp tabular monospace for indices, dates, periods, and timeline axis */
+.pillar-index,
+.news-date,
+.cv-period,
+.award-item-year,
+.trajectory-axis span,
+.news-evaluation-link time {
+  font-family: var(--font-mono) !important;
+  font-variant-numeric: tabular-nums;
+}
