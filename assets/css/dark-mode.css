@@ -518,3 +518,84 @@ html[data-theme="dark"] .paper-box-text .links .btn-accent:hover {
   background: rgba(255, 255, 255, 0.11) !important;
   border-color: #7dd3fc !important;
 }
+
+/* --- 全局极简主题深色适配 (v2026-12-07) --- */
+html[data-theme="dark"] .page__content h1 {
+  color: #f1f5f9 !important;
+  border-bottom-color: rgba(255, 255, 255, 0.1) !important;
+}
+html[data-theme="dark"] .accent-text {
+  color: #7dd3fc !important;
+}
+html[data-theme="dark"] .author-highlight {
+  background: rgba(125, 211, 252, 0.14) !important;
+  color: #bae6fd !important;
+}
+html[data-theme="dark"] .profile-bio,
+html[data-theme="dark"] .author__bio,
+html[data-theme="dark"] .sidebar blockquote {
+  border-left-color: #38bdf8 !important;
+}
+html[data-theme="dark"] .agenda-header h2,
+html[data-theme="dark"] .agenda-pillar h3,
+html[data-theme="dark"] .cv-top h3 {
+  color: #f1f5f9 !important;
+}
+html[data-theme="dark"] .agenda-header p,
+html[data-theme="dark"] .agenda-figure figcaption,
+html[data-theme="dark"] .news-date,
+html[data-theme="dark"] .news-role,
+html[data-theme="dark"] .cv-period,
+html[data-theme="dark"] .cv-desc,
+html[data-theme="dark"] .cv-top .cn-name {
+  color: #94a3b8 !important;
+}
+html[data-theme="dark"] .agenda-pillar,
+html[data-theme="dark"] .agenda-figure,
+html[data-theme="dark"] .news-panel,
+html[data-theme="dark"] .cv-list {
+  background: #16202e !important;
+  border-color: rgba(255, 255, 255, 0.09) !important;
+}
+html[data-theme="dark"] .agenda-pillar p,
+html[data-theme="dark"] .news-stream li,
+html[data-theme="dark"] .cv-role {
+  color: #cbd5e1 !important;
+}
+html[data-theme="dark"] .pillar-index,
+html[data-theme="dark"] .lane-label i {
+  color: #7dd3fc !important;
+}
+html[data-theme="dark"] .pillar-links a,
+html[data-theme="dark"] .news-panel .news-evaluation-link {
+  background: rgba(255, 255, 255, 0.06) !important;
+  border-color: rgba(255, 255, 255, 0.14) !important;
+  color: #dbeafe !important;
+}
+html[data-theme="dark"] .pillar-links a span {
+  color: #94a3b8 !important;
+}
+html[data-theme="dark"] .news-stream li,
+html[data-theme="dark"] .cv-row {
+  border-bottom-color: rgba(255, 255, 255, 0.07) !important;
+}
+html[data-theme="dark"] .cv-row:hover {
+  background: rgba(255, 255, 255, 0.03) !important;
+}
+html[data-theme="dark"] .cv-logo {
+  background: rgba(255, 255, 255, 0.95);
+  border-color: rgba(255, 255, 255, 0.12);
+}
+html[data-theme="dark"] .cv-top h3 a,
+html[data-theme="dark"] .cv-desc a,
+html[data-theme="dark"] .news-body strong {
+  color: #93c5fd !important;
+}
+html[data-theme="dark"] .news-highlight-oral {
+  background: rgba(125, 211, 252, 0.16) !important;
+  color: #bae6fd !important;
+}
+html[data-theme="dark"] .filter-bar {
+  background: #16202e !important;
+  border-color: rgba(255, 255, 255, 0.09) !important;
+}

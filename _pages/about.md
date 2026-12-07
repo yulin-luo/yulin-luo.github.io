@@ -35,129 +35,182 @@ My name is <span class="author-highlight">Yulin Luo</span> (罗峪霖). I'm a Ph
 </details>
 
 
-<div class="profile-summary-stack">
-  <div class="highlight-block floating-card research-profile-card">
-    <h3><i class="fas fa-robot"></i> Embodied Researcher</h3>
-    <ul>
-      <li><span class="primary-gradient-text">Generalizable models</span>:
-        designing architectures and learning algorithms for embodied foundation models that generalize across objects, skills, embodiments, scenes, and tasks.
-        <div class="profile-evidence-links">
-          <a href="#pub-deepvision-vla">DeepVision-VLA <span>ACM MM'26</span></a>
-          <a href="#pub-moase">MoASE <span>AAAI'26 Oral</span></a>
-        </div>
-      </li>
-      <li><span class="primary-gradient-text">Goal-aligned benchmarks</span>:
-        evaluating model capabilities under realistic conditions and against the long-term goal of open-world robot intelligence.
-        <div class="profile-evidence-links">
-          <a href="#pub-robobench">RoboBench <span>ECCV'26</span></a>
-        </div>
-      </li>
-      <li><span class="primary-gradient-text">Evaluation-driven co-evolution</span>:
-        turning diagnosed gaps into model and data redesign, then using improved models and data to define the next evaluation cycle.
-        <div class="profile-evidence-links">
-          <a href="#pub-ssd-llm">SSD-LLM <span>ECCV'24</span></a>
-        </div>
-      </li>
-    </ul>
-    <figure class="generalization-figure">
-      <img src="images/open_world_generalization_teaser_en.webp" alt="Open-world generalization hierarchy for embodied intelligence" width="1648" height="893" decoding="async" fetchpriority="high">
-    </figure>
+<section class="agenda-section" aria-labelledby="research-agenda-title">
+  <div class="agenda-header">
+    <h2 id="research-agenda-title">Research Agenda</h2>
+    <p>Closing the loop between embodied foundation models, goal-aligned evaluation, and data co-evolution.</p>
   </div>
-</div>
+  <div class="agenda-pillars">
+    <div class="agenda-pillar">
+      <div class="pillar-index">01</div>
+      <h3>Generalizable Models</h3>
+      <p>Architectures and learning algorithms that generalize across objects, skills, embodiments, and scenes.</p>
+      <div class="pillar-links">
+        <a href="#pub-deepvision-vla">DeepVision-VLA <span>ACM MM&apos;26</span></a>
+        <a href="#pub-moase">MoASE <span>AAAI&apos;26 Oral</span></a>
+      </div>
+    </div>
+    <div class="agenda-pillar">
+      <div class="pillar-index">02</div>
+      <h3>Goal-Aligned Benchmarks</h3>
+      <p>Diagnostic evaluation under realistic conditions aligned with open-world robot intelligence.</p>
+      <div class="pillar-links">
+        <a href="#pub-robobench">RoboBench <span>ECCV&apos;26</span></a>
+      </div>
+    </div>
+    <div class="agenda-pillar">
+      <div class="pillar-index">03</div>
+      <h3>Model&ndash;Data Co-Evolution</h3>
+      <p>Turning diagnosed failure modes into targeted data and model redesign across iterative cycles.</p>
+      <div class="pillar-links">
+        <a href="#pub-ssd-llm">SSD-LLM <span>ECCV&apos;24</span></a>
+      </div>
+    </div>
+  </div>
+  <figure class="generalization-figure agenda-figure">
+    <img src="images/open_world_generalization_teaser_en.webp" alt="Open-world generalization hierarchy for embodied intelligence" width="1648" height="893" decoding="async" fetchpriority="high">
+    <figcaption>Open-world generalization ladder for embodied intelligence &mdash; click to expand.</figcaption>
+  </figure>
+</section>
 
 <span class='anchor' id='news'></span>
-# 🔥 News
-<div class="news-panel" markdown="1">
-
-- *2026.07*: &nbsp;🎉 <b><a class="news-paper-link" href="#pub-deepvision-vla">DeepVision-VLA</a></b>, a vision-representation enhancement method for VLA models, is accepted to <span class="accent-text">ACM MM 2026</span>. (first author)
-- *2026.07*: &nbsp;🎉 <b><a class="news-paper-link" href="#pub-robobench">RoboBench</a></b> was accepted to <span class="accent-text">ECCV 2026</span> (first author).
-  <span class="news-evaluations" role="group" aria-label="RoboBench external evaluations">
-    <span class="news-evaluations-label">External evaluations</span>
-    <a class="news-evaluation-link" href="https://github.com/Tencent-Hunyuan/HY-Embodied"><span>Tencent HY-Embodied</span><time datetime="2026-07">2026.07</time></a>
-    <a class="news-evaluation-link" href="https://arxiv.org/abs/2609.24526"><span>Li Auto ME-VLM</span><time datetime="2026-09">2026.09</time></a>
-    <a class="news-evaluation-link" href="https://arxiv.org/abs/2609.19659"><span>ZTE EmbodiedMind</span><time datetime="2026-09">2026.09</time></a>
-    <a class="news-evaluation-link" href="https://arxiv.org/abs/2611.26519"><span>ACE Robotics ACE-Brain-0.7</span><time datetime="2026-11">2026.11</time></a>
-  </span>
-- *2025.11*: &nbsp;🎉 <b><a class="news-paper-link" href="#pub-moase">MoASE</a></b>, a sparse MoE adaptation method for robust continual test-time vision models, is accepted as <span class="news-highlight-oral">Oral</span> at <span class="accent-text">AAAI 2026</span>. (co-first author)
-- *2025.09*: &nbsp;🎉 <a class="news-paper-link" href="#pub-seear1">SEEA-R1</a>, a tree-structured RL fine-tuning method for self-evolving embodied agents, is accepted to <span class="accent-text">NeurIPS 2025</span>.
-- *2025.04*: &nbsp;🎉 <a class="news-paper-link" href="#pub-robomind">RoboMIND</a>, a multi-embodiment robot manipulation benchmark with normative data, is accepted to <span class="accent-text">RSS 2025</span>.
-- *2025.01*: &nbsp;🎉 <a class="news-paper-link" href="#pub-draw-and-understand">Draw-and-Understand</a>, a visual-prompt method that helps MLLMs understand user intent, is accepted to <span class="accent-text">ICLR 2025</span>.
-- *2024.07*: &nbsp;🎉 <b><a class="news-paper-link" href="#pub-ssd-llm">SSD-LLM</a></b>, an LLM-based dataset analyst for discovering subpopulation structure, is accepted to <span class="accent-text">ECCV 2024</span>. (first author)
-- *2023.12*: &nbsp;🎉 <b><a class="news-paper-link" href="#pub-mofme">MoFME</a></b>, an uncertainty-aware mixture-of-experts method for efficient image deweathering, is accepted to <span class="accent-text">AAAI 2024</span>.
-- *2023.09*: &nbsp;🎓 Started Ph.D. at Peking University, advised by Prof. Shanghang Zhang.
-- *2023.06*: &nbsp;🎓 Graduated with B.Eng. in Automation from Shanghai Jiao Tong University.
-- *2022.06*: &nbsp;🎉 <b><a class="news-paper-link" href="#pub-randstainna">RandStainNA</a></b>, a stain augmentation and normalization method for robust histology slide features, is accepted to <span class="accent-text">MICCAI 2022</span>. (co-first author)
-
+# News
+<div class="news-panel">
+  <ul class="news-stream">
+    <li>
+      <span class="news-date">2026.07</span>
+      <div class="news-body"><a class="news-paper-link" href="#pub-deepvision-vla">DeepVision-VLA</a> accepted to <strong>ACM MM 2026</strong> <span class="news-role">(first author)</span>.</div>
+    </li>
+    <li>
+      <span class="news-date">2026.07</span>
+      <div class="news-body">
+        <a class="news-paper-link" href="#pub-robobench">RoboBench</a> accepted to <strong>ECCV 2026</strong> <span class="news-role">(first author)</span>.
+        <span class="news-evaluations" role="group" aria-label="RoboBench external evaluations">
+          <span class="news-evaluations-label">External evaluations</span>
+          <a class="news-evaluation-link" href="https://github.com/Tencent-Hunyuan/HY-Embodied" target="_blank" rel="noopener"><span>Tencent HY-Embodied</span><time datetime="2026-07">2026.07</time></a>
+          <a class="news-evaluation-link" href="https://arxiv.org/abs/2609.24526" target="_blank" rel="noopener"><span>Li Auto ME-VLM</span><time datetime="2026-09">2026.09</time></a>
+          <a class="news-evaluation-link" href="https://arxiv.org/abs/2609.19659" target="_blank" rel="noopener"><span>ZTE EmbodiedMind</span><time datetime="2026-09">2026.09</time></a>
+          <a class="news-evaluation-link" href="https://arxiv.org/abs/2611.26519" target="_blank" rel="noopener"><span>ACE-Brain-0.7</span><time datetime="2026-11">2026.11</time></a>
+        </span>
+      </div>
+    </li>
+    <li>
+      <span class="news-date">2025.11</span>
+      <div class="news-body"><a class="news-paper-link" href="#pub-moase">MoASE</a> accepted as <span class="news-highlight-oral">Oral</span> at <strong>AAAI 2026</strong> <span class="news-role">(co-first author)</span>.</div>
+    </li>
+    <li>
+      <span class="news-date">2025.09</span>
+      <div class="news-body"><a class="news-paper-link" href="#pub-seear1">SEEA-R1</a> accepted to <strong>NeurIPS 2025</strong>.</div>
+    </li>
+    <li>
+      <span class="news-date">2025.04</span>
+      <div class="news-body"><a class="news-paper-link" href="#pub-robomind">RoboMIND</a> accepted to <strong>RSS 2025</strong>.</div>
+    </li>
+    <li>
+      <span class="news-date">2025.01</span>
+      <div class="news-body"><a class="news-paper-link" href="#pub-draw-and-understand">Draw-and-Understand</a> accepted to <strong>ICLR 2025</strong>.</div>
+    </li>
+    <li>
+      <span class="news-date">2024.07</span>
+      <div class="news-body"><a class="news-paper-link" href="#pub-ssd-llm">SSD-LLM</a> accepted to <strong>ECCV 2024</strong> <span class="news-role">(first author)</span>.</div>
+    </li>
+    <li>
+      <span class="news-date">2023.12</span>
+      <div class="news-body"><a class="news-paper-link" href="#pub-mofme">MoFME</a> accepted to <strong>AAAI 2024</strong>.</div>
+    </li>
+    <li>
+      <span class="news-date">2023.09</span>
+      <div class="news-body">Started Ph.D. at <strong>Peking University</strong>, advised by Prof. <a href="https://www.shanghangzhang.com/" target="_blank" rel="noopener">Shanghang Zhang</a>.</div>
+    </li>
+    <li>
+      <span class="news-date">2023.06</span>
+      <div class="news-body">Graduated with B.Eng. in Automation from <strong>Shanghai Jiao Tong University</strong>.</div>
+    </li>
+    <li>
+      <span class="news-date">2022.06</span>
+      <div class="news-body"><a class="news-paper-link" href="#pub-randstainna">RandStainNA</a> accepted to <strong>MICCAI 2022</strong> <span class="news-role">(co-first author)</span>.</div>
+    </li>
+  </ul>
 </div>
 
 <span class='anchor' id='education'></span>
-# 🏫 Education
-<div class="credential-list">
-  <div class="credential-card floating-card">
-    <div class="credential-period"><i class="fas fa-calendar-days"></i> 2023.09 - Present</div>
-    <img class="credential-logo" src="images/pku-logo-official.png" alt="Peking University logo" width="360" height="360" decoding="async" loading="lazy">
-    <div class="credential-content">
-      <h3>Peking University</h3>
-      <div class="credential-line"><i class="fas fa-graduation-cap"></i><span>Ph.D. Candidate</span></div>
-      <div class="credential-line"><i class="fas fa-building-columns"></i><span>School of Computer Science</span></div>
-      <div class="credential-line"><i class="fas fa-user-tie"></i><span>Advisor: Prof. <a href="https://www.shanghangzhang.com/" class="link-accent">Shanghang Zhang</a></span></div>
+# Education
+<div class="cv-list">
+  <div class="cv-row">
+    <img class="cv-logo" src="images/pku-logo-official.png" alt="Peking University logo" width="360" height="360" decoding="async" loading="lazy">
+    <div class="cv-main">
+      <div class="cv-top">
+        <h3>Peking University</h3>
+        <span class="cv-period">2023.09 &ndash; Present</span>
+      </div>
+      <div class="cv-role">Ph.D. Candidate, School of Computer Science</div>
+      <div class="cv-desc">Advisor: Prof. <a href="https://www.shanghangzhang.com/" target="_blank" rel="noopener">Shanghang Zhang</a></div>
     </div>
   </div>
-  <div class="credential-card floating-card">
-    <div class="credential-period"><i class="fas fa-calendar-days"></i> 2019.09 - 2023.06</div>
-    <img class="credential-logo" src="images/sjtu-logo-official.svg" alt="Shanghai Jiao Tong University logo" width="75" height="75" decoding="async" loading="lazy">
-    <div class="credential-content">
-      <h3>Shanghai Jiao Tong University</h3>
-      <div class="credential-line"><i class="fas fa-graduation-cap"></i><span>B.Eng. in Automation</span></div>
-      <div class="credential-line"><i class="fas fa-building-columns"></i><span>School of Electronic Information and Electrical Engineering</span></div>
-      <div class="credential-line"><i class="fas fa-chart-line"></i><span>GPA: 3.87/4.30; Major rank: 2/89.</span></div>
+  <div class="cv-row">
+    <img class="cv-logo" src="images/sjtu-logo-official.svg" alt="Shanghai Jiao Tong University logo" width="75" height="75" decoding="async" loading="lazy">
+    <div class="cv-main">
+      <div class="cv-top">
+        <h3>Shanghai Jiao Tong University</h3>
+        <span class="cv-period">2019.09 &ndash; 2023.06</span>
+      </div>
+      <div class="cv-role">B.Eng. in Automation, School of Electronic Information and Electrical Engineering</div>
+      <div class="cv-desc">GPA: 3.87 / 4.30 &middot; Major Rank: 2 / 89</div>
     </div>
   </div>
 </div>
 
 <span class='anchor' id='experience'></span>
-# 💼 Research Experience
-<div class="experience-list">
-  <div class="experience-card floating-card">
-    <div class="experience-period"><i class="fas fa-calendar-days"></i> 2026.07 - Present</div>
-    <img class="experience-logo" src="images/evophys-logo-official.png" alt="EvoPhys logo" width="1182" height="1182" decoding="async" loading="lazy">
-    <div class="experience-content">
-      <h3><a href="https://evophys.com/" class="link-accent">EvoPhys</a> <span class="cn-name">(宇万智能)</span></h3>
-      <div class="credential-line"><i class="fas fa-briefcase"></i><span>Chief AI Officer (CAIO)</span></div>
-      <div class="credential-line"><i class="fas fa-globe"></i><span>Unified foundation models integrating world engine and world policy.</span></div>
+# Research Experience
+<div class="cv-list">
+  <div class="cv-row">
+    <img class="cv-logo" src="images/evophys-logo-official.png" alt="EvoPhys logo" width="1182" height="1182" decoding="async" loading="lazy">
+    <div class="cv-main">
+      <div class="cv-top">
+        <h3><a href="https://evophys.com/" target="_blank" rel="noopener">EvoPhys</a> <span class="cn-name">(宇万智能)</span></h3>
+        <span class="cv-period">2026.07 &ndash; Present</span>
+      </div>
+      <div class="cv-role">Chief AI Officer (CAIO)</div>
+      <div class="cv-desc">Unified foundation models integrating world engine and world policy.</div>
     </div>
   </div>
-  <div class="experience-card floating-card">
-    <div class="experience-period"><i class="fas fa-calendar-days"></i> 2025.12 - 2026.07</div>
-    <img class="experience-logo" src="images/simplexity-logo.svg" alt="Simplexity Robotics logo" width="80" height="21" decoding="async" loading="lazy">
-    <div class="experience-content">
-      <h3><a href="https://www.simplexityrobotics.com/" class="link-accent">Simplexity Robotics</a> <span class="cn-name">(至简动力)</span></h3>
-      <div class="credential-line"><i class="fas fa-briefcase"></i><span>Research Intern</span></div>
-      <div class="credential-line"><i class="fas fa-robot"></i><span>Embodied intelligence and generalizable robot foundation models.</span></div>
+  <div class="cv-row">
+    <img class="cv-logo cv-logo-wide" src="images/simplexity-logo.svg" alt="Simplexity Robotics logo" width="80" height="21" decoding="async" loading="lazy">
+    <div class="cv-main">
+      <div class="cv-top">
+        <h3><a href="https://www.simplexityrobotics.com/" target="_blank" rel="noopener">Simplexity Robotics</a> <span class="cn-name">(至简动力)</span></h3>
+        <span class="cv-period">2025.12 &ndash; 2026.07</span>
+      </div>
+      <div class="cv-role">Research Intern</div>
+      <div class="cv-desc">Embodied intelligence and generalizable robot foundation models.</div>
     </div>
   </div>
-  <div class="experience-card floating-card">
-    <div class="experience-period"><i class="fas fa-calendar-days"></i> 2024.08 - 2025.10</div>
-    <img class="experience-logo" src="images/baai-logo.png" alt="BAAI logo" width="80" height="80" decoding="async" loading="lazy">
-    <div class="experience-content">
-      <h3><a href="https://www.baai.ac.cn/zh-cn/research" class="link-accent">Beijing Academy of Artificial Intelligence (BAAI)</a></h3>
-      <div class="credential-line"><i class="fas fa-briefcase"></i><span>Research Intern</span></div>
-      <div class="credential-line"><i class="fas fa-brain"></i><span>Embodied-brain benchmarks for multimodal large language models and robot intelligence.</span></div>
+  <div class="cv-row">
+    <img class="cv-logo" src="images/baai-logo.png" alt="BAAI logo" width="80" height="80" decoding="async" loading="lazy">
+    <div class="cv-main">
+      <div class="cv-top">
+        <h3><a href="https://www.baai.ac.cn/zh-cn/research" target="_blank" rel="noopener">Beijing Academy of Artificial Intelligence (BAAI)</a></h3>
+        <span class="cv-period">2024.08 &ndash; 2025.10</span>
+      </div>
+      <div class="cv-role">Research Intern</div>
+      <div class="cv-desc">Embodied-brain benchmarks for multimodal large language models and robot intelligence.</div>
     </div>
   </div>
-  <div class="experience-card floating-card">
-    <div class="experience-period"><i class="fas fa-calendar-days"></i> 2024.03 - 2024.08</div>
-    <img class="experience-logo" src="images/bytedance-logo.ico" alt="ByteDance logo" width="300" height="300" decoding="async" loading="lazy">
-    <div class="experience-content">
-      <h3><a href="https://www.bytedance.com/zh/" class="link-accent">ByteDance</a></h3>
-      <div class="credential-line"><i class="fas fa-briefcase"></i><span>Research Intern</span></div>
-      <div class="credential-line"><i class="fas fa-shield-halved"></i><span>Trust & Safety Applied Algorithm Team for Ads and E-commerce.</span></div>
+  <div class="cv-row">
+    <img class="cv-logo" src="images/bytedance-logo.ico" alt="ByteDance logo" width="300" height="300" decoding="async" loading="lazy">
+    <div class="cv-main">
+      <div class="cv-top">
+        <h3><a href="https://www.bytedance.com/zh/" target="_blank" rel="noopener">ByteDance</a></h3>
+        <span class="cv-period">2024.03 &ndash; 2024.08</span>
+      </div>
+      <div class="cv-role">Research Intern</div>
+      <div class="cv-desc">Trust &amp; Safety Applied Algorithm Team for Ads and E-commerce.</div>
     </div>
   </div>
 </div>
 
 <span class='anchor' id='publications'></span>
-# 📃 Publications
+# Publications
 
 <section class="research-trajectory floating-card" aria-labelledby="research-trajectory-title">
   <div class="trajectory-heading">
@@ -523,7 +576,7 @@ My name is <span class="author-highlight">Yulin Luo</span> (罗峪霖). I'm a Ph
 </div>
 
 <span class='anchor' id='awards'></span>
-# 🏆 Awards
+# Awards
 <div class="award-card award-card-group floating-card">
   <div class="award-group-header">
     <img class="award-group-logo" src="images/sjtu-logo-official.svg" alt="Shanghai Jiao Tong University logo" width="75" height="75" decoding="async" loading="lazy">
@@ -538,7 +591,7 @@ My name is <span class="author-highlight">Yulin Luo</span> (罗峪霖). I'm a Ph
 </div>
 
 <span class='anchor' id='services'></span>
-# 👓 Services
+# Services
 <div class="service-card floating-card">
   <div class="service-line"><i class="fas fa-pen-to-square"></i><span class="service-role">Conference Reviewer</span></div>
   <div class="service-tags">
@@ -552,7 +605,7 @@ My name is <span class="author-highlight">Yulin Luo</span> (罗峪霖). I'm a Ph
 <!-- TODO(可选): 期刊审稿 -->
 
 <span class='anchor' id='interests'></span>
-# ⚽ Interests
+# Interests
 <div class="interest-card floating-card">
   <div class="interest-header">
     <img class="interest-hero" src="images/interest/neuer.webp" alt="Manuel Neuer in the FC Bayern goalkeeper kit" width="550" height="418" decoding="async" loading="lazy">
@@ -595,7 +648,7 @@ My name is <span class="author-highlight">Yulin Luo</span> (罗峪霖). I'm a Ph
 </div>
 
 <span class='anchor' id='travel'></span>
-# ✈️ Travel
+# Travel
 <div class="interest-card floating-card">
   <div class="interest-intro">
     <div class="interest-title">Academic Conferences</div>
@@ -641,7 +694,7 @@ My name is <span class="author-highlight">Yulin Luo</span> (罗峪霖). I'm a Ph
 </div>
 
 <span class='anchor' id='friends'></span>
-# 🔗 Academic Friends
+# Academic Friends
 <div class="friends-card floating-card">
   <p class="friends-text">
     My academic friends include
@@ -650,7 +703,7 @@ My name is <span class="author-highlight">Yulin Luo</span> (罗峪霖). I'm a Ph
       from {{ group.affiliation }}{% unless forloop.last %}; {% else %}.{% endunless %}
     {% endfor %}
   </p>
-  <p class="friends-note">Too many friends to list everyone — let me know if I forgot you 😂</p>
+  <p class="friends-note">Too many great collaborators and friends to list everyone &mdash; drop me a note if I missed you.</p>
 </div>
 
 <script>

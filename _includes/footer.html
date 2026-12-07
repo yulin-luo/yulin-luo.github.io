@@ -61,7 +61,7 @@ document.addEventListener('DOMContentLoaded', function() {
       if (e.key === 'Escape') closeLightbox();
     });
     // Interests / Travel 卡片里的照片直接放大（webp 已是全分辨率）
-    document.querySelectorAll('.interest-card img').forEach(function(img) {
+    document.querySelectorAll('.interest-card img, .generalization-figure img').forEach(function(img) {
       img.addEventListener('click', function() { openLightbox(img.src, img.alt); });
     });
     // 论文配图：拦截原跳转，改为 lightbox 内放大
