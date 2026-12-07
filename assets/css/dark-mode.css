@@ -463,3 +463,58 @@ html[data-theme="dark"] .pub-group-count {
   background: rgba(255, 255, 255, 0.1);
   color: #b9c6d6;
 }
+
+/* --- 精简论文卡片深色适配 (v2026-12-07) --- */
+html[data-theme="dark"] .pub-legend {
+  color: #94a3b8 !important;
+}
+html[data-theme="dark"] .paper-box-figure-switcher .paper-image-link {
+  background: rgba(255, 255, 255, 0.96);
+  border-color: rgba(255, 255, 255, 0.14);
+}
+html[data-theme="dark"] .paper-fig-tabs {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.12);
+}
+html[data-theme="dark"] .paper-fig-tab {
+  color: #94a3b8 !important;
+}
+html[data-theme="dark"] .paper-fig-tab.active {
+  background: #233247;
+  color: #f1f5f9 !important;
+}
+html[data-theme="dark"] .paper-code {
+  background: rgba(125, 211, 252, 0.14);
+  color: #bae6fd !important;
+}
+html[data-theme="dark"] .paper-venue-pill {
+  background: #224b7a;
+  color: #f8fafc !important;
+}
+html[data-theme="dark"] .paper-venue-pill.paper-venue-oral {
+  background: linear-gradient(135deg, #224b7a 0%, #d44267 100%);
+}
+html[data-theme="dark"] .paper-role-pill {
+  background: rgba(255, 255, 255, 0.08);
+  color: #cbd5e1 !important;
+  border-color: rgba(255, 255, 255, 0.14);
+}
+html[data-theme="dark"] .paper-box-text .paper-tldr {
+  background: transparent !important;
+  color: #b9c6d6 !important;
+}
+html[data-theme="dark"] .paper-box-text .paper-tldr b {
+  color: #f1f5f9 !important;
+}
+html[data-theme="dark"] .paper-box-text .links .btn-accent {
+  background: rgba(255, 255, 255, 0.05) !important;
+  color: #dbe7f5 !important;
+  border-color: rgba(255, 255, 255, 0.14) !important;
+}
+html[data-theme="dark"] .paper-box-text .links .btn-accent i {
+  color: #7dd3fc !important;
+}
+html[data-theme="dark"] .paper-box-text .links .btn-accent:hover {
+  background: rgba(255, 255, 255, 0.11) !important;
+  border-color: #7dd3fc !important;
+}
