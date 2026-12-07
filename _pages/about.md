@@ -13,7 +13,7 @@ header:
 
 
 <span class='anchor' id='about-me'></span>
-My name is <span class="author-highlight">Yulin Luo</span> (罗峪霖). I'm a Ph.D. candidate (since 2023) at the <a href="https://cs.pku.edu.cn/" class="link-accent">School of Computer Science</a>, **Peking University**, advised by Prof. <a href="https://www.shanghangzhang.com/" class="link-accent">Shanghang Zhang</a>. I received my Bachelor's degree in Automation from **Shanghai Jiao Tong University** in 2023. My current vision is <span class="accent-text">open-world generalization for embodied intelligence</span>. More details are available in my <a href="/files/Yulin_Luo_CV.pdf" class="link-accent"><i class="fas fa-file-pdf"></i> curriculum vitae</a>.
+My name is <strong class="intro-name">Yulin Luo</strong> (罗峪霖). I'm a Ph.D. candidate (since 2023) at the <a href="https://cs.pku.edu.cn/" class="link-accent">School of Computer Science</a>, **Peking University**, advised by Prof. <a href="https://www.shanghangzhang.com/" class="link-accent">Shanghang Zhang</a>. I received my Bachelor's degree in Automation from **Shanghai Jiao Tong University** in 2023. My current vision is <span class="accent-text">open-world generalization for embodied intelligence</span>. More details are available in my <a href="/files/Yulin_Luo_CV.pdf" class="link-accent"><i class="fas fa-file-pdf"></i> curriculum vitae</a>.
 
 <details class="quick-jump-nav">
   <summary aria-label="Open section navigation">
@@ -44,16 +44,16 @@ My name is <span class="author-highlight">Yulin Luo</span> (罗峪霖). I'm a Ph
     <div class="agenda-pillar">
       <div class="pillar-index">01</div>
       <h3>Generalizable Models</h3>
-      <p>Architectures and learning algorithms that generalize across objects, skills, embodiments, and scenes.</p>
+      <p>Foundation architectures generalizing across objects, skills, and embodiments.</p>
       <div class="pillar-links">
-        <a href="#pub-deepvision-vla">DeepVision-VLA <span>ACM MM&apos;26</span></a>
-        <a href="#pub-moase">MoASE <span>AAAI&apos;26 Oral</span></a>
+        <a href="#pub-deepvision-vla">DeepVision-VLA <span>MM&apos;26</span></a>
+        <a href="#pub-moase">MoASE <span>AAAI&apos;26</span></a>
       </div>
     </div>
     <div class="agenda-pillar">
       <div class="pillar-index">02</div>
       <h3>Goal-Aligned Benchmarks</h3>
-      <p>Diagnostic evaluation under realistic conditions aligned with open-world robot intelligence.</p>
+      <p>Realistic diagnostic benchmarks predictive of open-world robot performance.</p>
       <div class="pillar-links">
         <a href="#pub-robobench">RoboBench <span>ECCV&apos;26</span></a>
       </div>
@@ -61,7 +61,7 @@ My name is <span class="author-highlight">Yulin Luo</span> (罗峪霖). I'm a Ph
     <div class="agenda-pillar">
       <div class="pillar-index">03</div>
       <h3>Model&ndash;Data Co-Evolution</h3>
-      <p>Turning diagnosed failure modes into targeted data and model redesign across iterative cycles.</p>
+      <p>Turning diagnosed failure modes into targeted data and model redesign.</p>
       <div class="pillar-links">
         <a href="#pub-ssd-llm">SSD-LLM <span>ECCV&apos;24</span></a>
       </div>
@@ -288,7 +288,7 @@ My name is <span class="author-highlight">Yulin Luo</span> (罗峪霖). I'm a Ph
   </div>
 </section>
 
-<p class="pub-legend"><sup>*</sup> Equal contribution &middot; <sup>&dagger;</sup> Project lead &middot; <sup>&#9993;</sup> Corresponding author &middot; Click any figure to zoom or toggle <strong>Teaser / Method</strong>.</p>
+<p class="pub-legend"><sup>*</sup> Equal contribution &middot; <sup>&dagger;</sup> Project lead &middot; <sup>&#9993;</sup> Corresponding &middot; Click figures to zoom or switch <strong>Teaser / Method</strong>.</p>
 <div id="publications-wrapper">
   <div id="filter-container" class="filter-bar">
     <div class="filter-group">
@@ -337,11 +337,12 @@ My name is <span class="author-highlight">Yulin Luo</span> (罗峪霖). I'm a Ph
       </div>
     </div>
     <div class="paper-box-text">
-      <h3><span class="paper-code">DeepVision-VLA</span> Look Before Acting: Enhancing Vision Foundation Representations for Vision-Language-Action Models</h3>
+      <h3>Look Before Acting: Enhancing Vision Foundation Representations for Vision-Language-Action Models</h3>
       <div class="authors"><span class="author-highlight">Yulin Luo</span><sup>*</sup>, Hao Chen<sup>*&dagger;</sup>, Zhuangzhe Wu<sup>*</sup>, Bowen Sui<sup>*</sup>, Jiaming Liu<sup>*&dagger;</sup>, et al., Shanghang Zhang<sup>&#9993;</sup></div>
       <div class="paper-meta-row">
         <span class="paper-venue-pill" title="ACM International Conference on Multimedia (ACM MM), 2026 · arXiv 2026.03">ACM MM 2026</span>
         <span class="paper-role-pill">First author</span>
+        <span class="paper-alias">Project: DeepVision-VLA</span>
       </div>
       <p class="paper-tldr">Visual-token sensitivity decays with VLA depth; injecting multi-level vision features via VL-MoT and action-guided pruning delivers <b>+9.0% / +7.5%</b> over prior SOTA on simulation and real robots.</p>
       <div class="links">
@@ -393,11 +394,12 @@ My name is <span class="author-highlight">Yulin Luo</span> (罗峪霖). I'm a Ph
       </div>
     </div>
     <div class="paper-box-text">
-      <h3><span class="paper-code">MoASE</span> Decomposing the Neurons: Activation Sparsity via Mixture of Experts for Continual Test-Time Adaptation</h3>
+      <h3>Decomposing the Neurons: Activation Sparsity via Mixture of Experts for Continual Test-Time Adaptation</h3>
       <div class="authors">Rongyu Zhang<sup>*</sup>, Aosong Cheng<sup>*</sup>, <span class="author-highlight">Yulin Luo</span><sup>*</sup>, Gaole Dai, Huanrui Yang, et al., Shanghang Zhang<sup>&#9993;</sup></div>
       <div class="paper-meta-row">
         <span class="paper-venue-pill paper-venue-oral" title="AAAI Conference on Artificial Intelligence (AAAI), 2026 (Oral) · arXiv 2024.05">AAAI 2026 · Oral</span>
         <span class="paper-role-pill">Co-first author</span>
+        <span class="paper-alias">Project: MoASE</span>
       </div>
       <p class="paper-tldr">Decomposes domain-specific sparse neuron activations into MoE experts for continual test-time adaptation, reaching SOTA across 4 CTTA benchmarks without revisiting past data.</p>
       <div class="links">
@@ -419,11 +421,12 @@ My name is <span class="author-highlight">Yulin Luo</span> (罗峪霖). I'm a Ph
       </div>
     </div>
     <div class="paper-box-text">
-      <h3><span class="paper-code">SSD-LLM</span> LLM as Dataset Analyst: Subpopulation Structure Discovery with Large Language Model</h3>
+      <h3>LLM as Dataset Analyst: Subpopulation Structure Discovery with Large Language Model</h3>
       <div class="authors"><span class="author-highlight">Yulin Luo</span><sup>*</sup>, Ruichuan An<sup>*</sup>, Bocheng Zou, Yiming Tang, Jiaming Liu, Shanghang Zhang<sup>&#9993;</sup></div>
       <div class="paper-meta-row">
         <span class="paper-venue-pill" title="European Conference on Computer Vision (ECCV), 2024 · arXiv 2024.05">ECCV 2024</span>
         <span class="paper-role-pill">First author</span>
+        <span class="paper-alias">Project: SSD-LLM</span>
       </div>
       <p class="paper-tldr">Casts an LLM as an automated dataset analyst to discover four-layer subpopulation structures, unifying subpopulation organization, shift mitigation, and slice discovery.</p>
       <div class="links">
@@ -531,10 +534,11 @@ My name is <span class="author-highlight">Yulin Luo</span> (罗峪霖). I'm a Ph
       </div>
     </div>
     <div class="paper-box-text">
-      <h3><span class="paper-code">MoFME</span> Efficient Deweather Mixture-of-Experts with Uncertainty-Aware Feature-Wise Linear Modulation</h3>
+      <h3>Efficient Deweather Mixture-of-Experts with Uncertainty-Aware Feature-Wise Linear Modulation</h3>
       <div class="authors">Rongyu Zhang, <span class="author-highlight">Yulin Luo</span>, Jiaming Liu, Huanrui Yang, Zhen Dong, et al., Yuan Du<sup>&#9993;</sup>, Shanghang Zhang<sup>&#9993;</sup></div>
       <div class="paper-meta-row">
         <span class="paper-venue-pill" title="AAAI Conference on Artificial Intelligence (AAAI), 2024 · arXiv 2023.12">AAAI 2024</span>
+        <span class="paper-alias">Project: MoFME</span>
       </div>
       <p class="paper-tldr">Implicitly instantiates weather experts via uncertainty-aware feature modulation, matching SOTA deweathering while cutting <b>72% parameters</b> and <b>39% inference time</b>.</p>
       <div class="links">

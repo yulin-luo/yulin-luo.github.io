@@ -3490,3 +3490,127 @@ a.profile-contact-item:hover {
   background: #012F63 !important;
   color: #ffffff !important;
 }
+
+/* ==========================================================================
+   Precision Typographic & Layout Polish (v2026-12-07b)
+   ========================================================================== */
+
+/* Fix .accent-text: completely clear legacy gradient clip */
+.accent-text {
+  background: none !important;
+  -webkit-background-clip: border-box !important;
+  background-clip: border-box !important;
+  -webkit-text-fill-color: #0f172a !important;
+  color: #0f172a !important;
+  font-weight: 650 !important;
+}
+
+/* Top intro paragraph & clean calm link underlines (no pink sweep) */
+.page__content > p:first-of-type {
+  font-size: 0.96rem !important;
+  line-height: 1.72 !important;
+  color: #334155 !important;
+  margin-bottom: 1.25rem !important;
+}
+
+.intro-name {
+  color: #0f172a;
+  font-weight: 750;
+}
+
+.page__content .link-accent {
+  color: #012F63 !important;
+  font-weight: 550 !important;
+  text-decoration: underline !important;
+  text-decoration-color: rgba(1, 47, 99, 0.28) !important;
+  text-underline-offset: 3px !important;
+  text-decoration-thickness: 1px !important;
+}
+
+.page__content .link-accent::after {
+  display: none !important;
+}
+
+.page__content .link-accent:hover {
+  color: #0f172a !important;
+  text-decoration-color: #012F63 !important;
+}
+
+/* Fix sidebar .profile-intro leftover pink left stripe */
+.profile-intro {
+  border-left: 3px solid #012F63 !important;
+  background: #f8fafc !important;
+  color: #334155 !important;
+}
+
+/* Masthead: tighten nav item spacing slightly so all sections fit cleanly on desktop */
+.greedy-nav .visible-links a {
+  margin: 0 0.58rem !important;
+  font-size: 0.88rem !important;
+  color: #334155 !important;
+}
+
+.greedy-nav .visible-links a:hover,
+.greedy-nav .visible-links a.active {
+  color: #012F63 !important;
+}
+
+/* Make main content fill available width cleanly (reduce right whitespace) */
+@media (min-width: 64em) {
+  .page {
+    padding-right: 0 !important;
+  }
+  .page__inner-wrap {
+    max-width: 100% !important;
+  }
+}
+
+/* Equal-height compact Research Agenda pillar cards */
+.agenda-pillars {
+  align-items: stretch !important;
+  gap: 0.75rem !important;
+}
+
+.agenda-pillar {
+  padding: 0.85rem 0.95rem !important;
+}
+
+.agenda-pillar p {
+  margin: 0 0 0.65rem !important;
+  font-size: 0.80rem !important;
+  line-height: 1.48 !important;
+}
+
+.pillar-links {
+  padding-top: 0.52rem;
+  border-top: 1px solid #f1f5f9;
+  gap: 0.3rem !important;
+  flex-wrap: wrap;
+}
+
+.pillar-links a {
+  padding: 0.14rem 0.4rem !important;
+  font-size: 0.68rem !important;
+  gap: 0.22rem !important;
+  white-space: nowrap;
+}
+
+/* Single-line pub-legend (no widow word) */
+.pub-legend {
+  font-size: 0.76rem !important;
+  line-height: 1.45 !important;
+  margin: 0.2rem 0 0.8rem !important;
+}
+
+/* Subtle project alias in paper metadata row (never inside <h3> title) */
+.paper-alias {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.14rem 0.5rem;
+  border-radius: 6px;
+  background: #f8fafc;
+  color: #475569 !important;
+  border: 1px solid rgba(15, 23, 42, 0.09);
+  font-size: 0.71rem;
+  font-weight: 600;
+}

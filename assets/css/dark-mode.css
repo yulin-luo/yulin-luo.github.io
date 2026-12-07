@@ -599,3 +599,32 @@ html[data-theme="dark"] .filter-bar {
   background: #16202e !important;
   border-color: rgba(255, 255, 255, 0.09) !important;
 }
+
+/* --- 精细排版与配色深色适配 (v2026-12-07b) --- */
+html[data-theme="dark"] .accent-text {
+  -webkit-text-fill-color: #f1f5f9 !important;
+  color: #f1f5f9 !important;
+}
+html[data-theme="dark"] .page__content > p:first-of-type {
+  color: #cbd5e1 !important;
+}
+html[data-theme="dark"] .intro-name {
+  color: #f8fafc !important;
+}
+html[data-theme="dark"] .page__content .link-accent {
+  color: #93c5fd !important;
+  text-decoration-color: rgba(147, 197, 253, 0.38) !important;
+}
+html[data-theme="dark"] .profile-intro {
+  border-left-color: #38bdf8 !important;
+  background: rgba(255, 255, 255, 0.05) !important;
+  color: #cbd5e1 !important;
+}
+html[data-theme="dark"] .pillar-links {
+  border-top-color: rgba(255, 255, 255, 0.08) !important;
+}
+html[data-theme="dark"] .paper-alias {
+  background: rgba(255, 255, 255, 0.06) !important;
+  color: #cbd5e1 !important;
+  border-color: rgba(255, 255, 255, 0.12) !important;
+}
