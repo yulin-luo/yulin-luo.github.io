@@ -68,7 +68,7 @@ My name is <strong class="intro-name">Yulin Luo</strong> (罗峪霖). I am a Ph.
     </div>
   </div>
   <figure class="generalization-figure agenda-figure">
-    <img src="images/open_world_generalization_teaser_en.webp?v=20261207-vec" alt="Open-world generalization ladder for embodied intelligence" width="2400" height="1320" decoding="async" fetchpriority="high">
+    <img src="images/open_world_generalization_teaser_en.webp?v=20261218-editorial" alt="Open-world generalization ladder for embodied intelligence" width="2400" height="1350" decoding="async" fetchpriority="high">
     <figcaption>Open-world generalization ladder for embodied intelligence &mdash; click to expand.</figcaption>
   </figure>
 </section>
@@ -342,9 +342,8 @@ My name is <strong class="intro-name">Yulin Luo</strong> (罗峪霖). I am a Ph.
       <div class="paper-meta-row">
         <span class="paper-venue-pill" title="ACM International Conference on Multimedia (ACM MM), 2026 · arXiv 2026.03">ACM MM 2026</span>
         <span class="paper-role-pill">First author</span>
-        <span class="paper-alias">Project: DeepVision-VLA</span>
       </div>
-      <p class="paper-tldr">Visual-token sensitivity decays with VLA depth; injecting multi-level vision features via VL-MoT and action-guided pruning delivers <b>+9.0% / +7.5%</b> over prior SOTA on simulation and real robots.</p>
+      <p class="paper-tldr">Visual-token sensitivity decays with VLA depth; <b>DeepVision-VLA</b> injects multi-level vision features via VL-MoT and action-guided pruning, delivering <b>+9.0% / +7.5%</b> over prior SOTA on simulation and real robots.</p>
       <div class="links">
         <a href="https://arxiv.org/abs/2603.15618" class="btn-accent"><i class="fas fa-file-alt"></i> Paper</a>
         <a href="https://deepvision-vla.github.io/" class="btn-accent"><i class="fas fa-globe"></i> Project</a>
@@ -399,9 +398,8 @@ My name is <strong class="intro-name">Yulin Luo</strong> (罗峪霖). I am a Ph.
       <div class="paper-meta-row">
         <span class="paper-venue-pill paper-venue-oral" title="AAAI Conference on Artificial Intelligence (AAAI), 2026 (Oral) · arXiv 2024.05">AAAI 2026 · Oral</span>
         <span class="paper-role-pill">Co-first author</span>
-        <span class="paper-alias">Project: MoASE</span>
       </div>
-      <p class="paper-tldr">Decomposes domain-specific sparse neuron activations into MoE experts for continual test-time adaptation, reaching SOTA across 4 CTTA benchmarks without revisiting past data.</p>
+      <p class="paper-tldr"><b>MoASE</b> decomposes domain-specific sparse neuron activations into MoE experts for continual test-time adaptation, reaching SOTA across 4 CTTA benchmarks without revisiting past data.</p>
       <div class="links">
         <a href="https://arxiv.org/abs/2405.16486" class="btn-accent"><i class="fas fa-file-alt"></i> Paper</a>
         <a href="https://doi.org/10.1609/aaai.v40i42.40922" class="btn-accent"><i class="fas fa-award"></i> AAAI</a>
@@ -426,9 +424,8 @@ My name is <strong class="intro-name">Yulin Luo</strong> (罗峪霖). I am a Ph.
       <div class="paper-meta-row">
         <span class="paper-venue-pill" title="European Conference on Computer Vision (ECCV), 2024 · arXiv 2024.05">ECCV 2024</span>
         <span class="paper-role-pill">First author</span>
-        <span class="paper-alias">Project: SSD-LLM</span>
       </div>
-      <p class="paper-tldr">Casts an LLM as an automated dataset analyst to discover four-layer subpopulation structures, unifying subpopulation organization, shift mitigation, and slice discovery.</p>
+      <p class="paper-tldr"><b>SSD-LLM</b> casts an LLM as an automated dataset analyst to discover four-layer subpopulation structures, unifying subpopulation organization, shift mitigation, and slice discovery.</p>
       <div class="links">
         <a href="https://arxiv.org/abs/2405.02363" class="btn-accent"><i class="fas fa-file-alt"></i> Paper</a>
         <a href="https://llm-as-dataset-analyst.github.io/" class="btn-accent"><i class="fas fa-globe"></i> Project</a>
@@ -538,9 +535,8 @@ My name is <strong class="intro-name">Yulin Luo</strong> (罗峪霖). I am a Ph.
       <div class="authors">Rongyu Zhang, <span class="author-highlight">Yulin Luo</span>, Jiaming Liu, Huanrui Yang, Zhen Dong, et al., Yuan Du<sup>&#9993;</sup>, Shanghang Zhang<sup>&#9993;</sup></div>
       <div class="paper-meta-row">
         <span class="paper-venue-pill" title="AAAI Conference on Artificial Intelligence (AAAI), 2024 · arXiv 2023.12">AAAI 2024</span>
-        <span class="paper-alias">Project: MoFME</span>
       </div>
-      <p class="paper-tldr">Implicitly instantiates weather experts via uncertainty-aware feature modulation, matching SOTA deweathering while cutting <b>72% parameters</b> and <b>39% inference time</b>.</p>
+      <p class="paper-tldr"><b>MoFME</b> implicitly instantiates weather experts via uncertainty-aware feature modulation, matching SOTA deweathering while cutting <b>72% parameters</b> and <b>39% inference time</b>.</p>
       <div class="links">
         <a href="https://arxiv.org/abs/2312.16610" class="btn-accent"><i class="fas fa-file-alt"></i> Paper</a>
         <a href="https://doi.org/10.1609/aaai.v38i15.29622" class="btn-accent"><i class="fas fa-award"></i> AAAI</a>
