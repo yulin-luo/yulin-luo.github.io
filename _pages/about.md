@@ -87,10 +87,11 @@ My name is <strong class="intro-name">Yulin Luo</strong> (罗峪霖). I am a Ph.
         <a class="news-paper-link" href="#pub-robobench">RoboBench</a> accepted to <strong>ECCV 2026</strong> <span class="news-role">(first author)</span>.
         <span class="news-evaluations" role="group" aria-label="RoboBench external evaluations">
           <span class="news-evaluations-label">External evaluations</span>
-          <a class="news-evaluation-link" href="https://github.com/Tencent-Hunyuan/HY-Embodied" target="_blank" rel="noopener"><span>Tencent HY-Embodied</span><time datetime="2026-07">2026.07</time></a>
+          <a class="news-evaluation-link" href="https://www.pi.website/blog/pi1" target="_blank" rel="noopener"><span>Physical Intelligence &pi;<sub>1</sub></span><time datetime="2026-12">2026.12</time></a>
+          <a class="news-evaluation-link" href="https://arxiv.org/abs/2611.26519" target="_blank" rel="noopener"><span>ACE-Brain-0.7</span><time datetime="2026-11">2026.11</time></a>
           <a class="news-evaluation-link" href="https://arxiv.org/abs/2609.24526" target="_blank" rel="noopener"><span>Li Auto ME-VLM</span><time datetime="2026-09">2026.09</time></a>
           <a class="news-evaluation-link" href="https://arxiv.org/abs/2609.19659" target="_blank" rel="noopener"><span>ZTE EmbodiedMind</span><time datetime="2026-09">2026.09</time></a>
-          <a class="news-evaluation-link" href="https://arxiv.org/abs/2611.26519" target="_blank" rel="noopener"><span>ACE-Brain-0.7</span><time datetime="2026-11">2026.11</time></a>
+          <a class="news-evaluation-link" href="https://github.com/Tencent-Hunyuan/HY-Embodied" target="_blank" rel="noopener"><span>Tencent HY-Embodied</span><time datetime="2026-07">2026.07</time></a>
         </span>
       </div>
     </li>
@@ -371,7 +372,7 @@ My name is <strong class="intro-name">Yulin Luo</strong> (罗峪霖). I am a Ph.
         <span class="paper-venue-pill" title="European Conference on Computer Vision (ECCV), 2026 · arXiv 2025.10">ECCV 2026</span>
         <span class="paper-role-pill">First author</span>
       </div>
-      <p class="paper-tldr">Evaluates MLLMs as embodied brains across <b>6,092 QA pairs</b> and 5 cognitive dimensions, showing cognitive scores predict downstream VLA performance; adopted by Tencent HY-Embodied, Li Auto, ZTE, and ACE Robotics.</p>
+      <p class="paper-tldr">Evaluates MLLMs as embodied brains across <b>6,092 QA pairs</b> and 5 cognitive dimensions, showing cognitive scores predict downstream VLA performance; adopted by Physical Intelligence (&pi;<sub>1</sub>), Tencent HY-Embodied, Li Auto, ZTE, and ACE Robotics.</p>
       <div class="links">
         <a href="https://arxiv.org/abs/2510.17801" class="btn-accent"><i class="fas fa-file-alt"></i> Paper</a>
         <a href="https://robo-bench.github.io/" class="btn-accent"><i class="fas fa-globe"></i> Project</a>
