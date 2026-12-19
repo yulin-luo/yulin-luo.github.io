@@ -78,6 +78,10 @@ My name is <strong class="intro-name">Yulin Luo</strong> (罗峪霖). I am a Ph.
 <div class="news-panel">
   <ul class="news-stream">
     <li>
+      <span class="news-date">2026.12</span>
+      <div class="news-body"><a class="news-paper-link" href="https://www.pi.website/blog/pi1" target="_blank" rel="noopener">Physical Intelligence &pi;<sub>1</sub></a> adopts <a class="news-paper-link" href="#pub-robobench">RoboBench</a> in its vision-language evaluation suite.</div>
+    </li>
+    <li>
       <span class="news-date">2026.07</span>
       <div class="news-body"><a class="news-paper-link" href="#pub-deepvision-vla">DeepVision-VLA</a> accepted to <strong>ACM MM 2026</strong> <span class="news-role">(first author)</span>.</div>
     </li>
@@ -372,7 +376,7 @@ My name is <strong class="intro-name">Yulin Luo</strong> (罗峪霖). I am a Ph.
         <span class="paper-venue-pill" title="European Conference on Computer Vision (ECCV), 2026 · arXiv 2025.10">ECCV 2026</span>
         <span class="paper-role-pill">First author</span>
       </div>
-      <p class="paper-tldr">Evaluates MLLMs as embodied brains across <b>6,092 QA pairs</b> and 5 cognitive dimensions, showing cognitive scores predict downstream VLA performance; adopted by Physical Intelligence (&pi;<sub>1</sub>), Tencent HY-Embodied, Li Auto, ZTE, and ACE Robotics.</p>
+      <p class="paper-tldr">Evaluates MLLMs as embodied brains across <b>6,092 QA pairs</b> and 5 cognitive dimensions, showing cognitive scores predict downstream VLA performance; adopted by Physical Intelligence &pi;<sub>1</sub>, Tencent HY-Embodied, Li Auto, ZTE, and ACE Robotics.</p>
       <div class="links">
         <a href="https://arxiv.org/abs/2510.17801" class="btn-accent"><i class="fas fa-file-alt"></i> Paper</a>
         <a href="https://robo-bench.github.io/" class="btn-accent"><i class="fas fa-globe"></i> Project</a>
