@@ -353,7 +353,7 @@ My name is <strong class="intro-name">Yulin Luo</strong> (罗峪霖). I am a Ph.
         <a href="https://arxiv.org/abs/2603.15618" class="btn-accent"><i class="fas fa-file-alt"></i> Paper</a>
         <a href="https://deepvision-vla.github.io/" class="btn-accent"><i class="fas fa-globe"></i> Project</a>
         <a href="https://github.com/yulin-luo/deepvision-vla" class="btn-accent"><i class="fab fa-github"></i> Code</a>
-        <a href="https://huggingface.co/lyl010221-pku/deepvision-vla-qwenvla-oft-h16" class="btn-accent"><i class="fas fa-cube"></i> Models</a>
+        <a href="https://huggingface.co/collections/lyl010221-pku/deepvision-vla-6b030965d2acd95487d39617" class="btn-accent"><i class="fas fa-cube"></i> Models</a>
         <a href="https://mp.weixin.qq.com/s/q9brBo3pf750Lq6UXchK3g" class="btn-accent media-link" target="_blank" rel="noopener"><i class="fas fa-newspaper"></i> 量子位</a>
       </div>
     </div>
