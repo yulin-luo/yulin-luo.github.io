@@ -173,7 +173,7 @@ My name is <strong class="intro-name">Yulin Luo</strong> (罗峪霖). I am a Ph.
     <div class="cv-main">
       <div class="cv-top">
         <h3><a href="https://evophys.com/" target="_blank" rel="noopener">EvoPhys</a> <span class="cn-name">(宇万智能)</span></h3>
-        <span class="cv-period">2026.07 &ndash; Present</span>
+        <span class="cv-period">2026.08 &ndash; Present</span>
       </div>
       <div class="cv-role">Chief AI Officer (CAIO)</div>
       <div class="cv-desc">Unified foundation models integrating world engine and world policy.</div>
