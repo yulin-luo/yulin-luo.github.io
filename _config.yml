@@ -90,7 +90,6 @@ include:
 exclude:
   - docs
   - google_scholar_crawler
-  - reference_homepages
   - run_server.sh
   - "*.sublime-project"
   - "*.sublime-workspace"
