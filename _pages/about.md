@@ -334,10 +334,10 @@ My name is <strong class="intro-name">Yulin Luo</strong> (罗峪霖). I am a Ph.
   <div id="pub-deepvision-vla" class='paper-box floating-card' data-order="20260315618" data-tags="First Author, Conference, CCF-A, Embodied AI, VLA">
     <div class="paper-box-image paper-box-figure-switcher">
       <a class="paper-image-link" href="images/deepvision-vla-teaser.webp" aria-label="Open full-size DeepVision-VLA teaser">
-        <img src="images/deepvision-vla-teaser.webp" alt="DeepVision-VLA teaser" width="1281" height="521" decoding="async" loading="lazy">
+        <img src="images/deepvision-vla-teaser.webp" alt="DeepVision-VLA teaser" width="1964" height="738" decoding="async" loading="lazy">
       </a>
       <div class="paper-fig-tabs" role="tablist" aria-label="Figure view">
-        <button class="paper-fig-tab active" type="button" role="tab" aria-selected="true" data-fig-src="images/deepvision-vla-teaser.webp" data-fig-alt="DeepVision-VLA teaser" data-fig-w="1281" data-fig-h="521">Teaser</button>
+        <button class="paper-fig-tab active" type="button" role="tab" aria-selected="true" data-fig-src="images/deepvision-vla-teaser.webp" data-fig-alt="DeepVision-VLA teaser" data-fig-w="1964" data-fig-h="738">Teaser</button>
         <button class="paper-fig-tab" type="button" role="tab" aria-selected="false" data-fig-src="images/deepvision-vla-method.webp" data-fig-alt="DeepVision-VLA method diagram" data-fig-w="1800" data-fig-h="926">Method</button>
       </div>
     </div>
@@ -348,7 +348,7 @@ My name is <strong class="intro-name">Yulin Luo</strong> (罗峪霖). I am a Ph.
         <span class="paper-venue-pill" title="ACM International Conference on Multimedia (ACM MM), 2026 · arXiv 2026.03">ACM MM 2026</span>
         <span class="paper-role-pill">First author</span>
       </div>
-      <p class="paper-tldr">Visual-token sensitivity decays with VLA depth; <b>DeepVision-VLA</b> injects multi-level vision features via VL-MoT and action-guided pruning, delivering <b>+9.0% / +7.5%</b> over prior SOTA on simulation and real robots.</p>
+      <p class="paper-tldr">Visual-token sensitivity decays with VLA depth; <b>DeepVision-VLA</b> injects multi-level vision features via VL-MoT and action-guided pruning, delivering <b>+9.0% / +8.1%</b> over prior SOTA on simulation and real robots.</p>
       <div class="links">
         <a href="https://arxiv.org/abs/2603.15618" class="btn-accent"><i class="fas fa-file-alt"></i> Paper</a>
         <a href="https://deepvision-vla.github.io/" class="btn-accent"><i class="fas fa-globe"></i> Project</a>
